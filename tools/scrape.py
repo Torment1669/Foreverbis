@@ -234,26 +234,22 @@ def wowhead(page, specs, log):
     gear = {}
     for key, _c, _n in specs:
         for path in WOWHEAD_PATHS.get(key, []):
-            for suffix in ("", "-pre-raid"):
-                url = f"https://www.wowhead.com/forever/guide/classes/{path}{suffix}"
-                try:
-                    resp = goto(page, url)
-                except Exception as e:
-                    log(f"wowhead {key}: {e}")
-                    continue
-                if resp and resp.status >= 400:
-                    if not suffix:
-                        log(f"wowhead {key}: HTTP {resp.status} {url}")
-                    continue
-                phase, slots = parse_wowhead(page.content())
-                if slots:
-                    # Wowhead publishes one ranked list per phase; show it under both toggles.
-                    gear.setdefault(key, {})[phase] = {"realistic": slots, "full": slots}
-                    log(f"wowhead {key}: {phase} {len(slots)} slots")
-                elif not suffix:
-                    save_debug(page, f"wowhead-{key}")
-            if key in gear:
+            url = f"https://www.wowhead.com/forever/guide/classes/{path}"
+            try:
+                resp = goto(page, url)
+            except Exception as e:
+                log(f"wowhead {key}: {e}")
+                continue
+            if resp and resp.status >= 400:
+                log(f"wowhead {key}: HTTP {resp.status} {url}")
+                continue
+            phases = parse_wowhead(page.content(), norm_slot)
+            if phases:
+                # Wowhead publishes one ranked list per phase; show it under both toggles.
+                gear[key] = {ph: {"realistic": sl, "full": sl} for ph, sl in phases.items()}
+                log(f"wowhead {key}: " + ", ".join(f"{ph} {len(sl)} slots" for ph, sl in phases.items()))
                 break
+            save_debug(page, f"wowhead-{key}")
     return {"source": "Wowhead", "updated": TODAY, "gear": gear}
 
 

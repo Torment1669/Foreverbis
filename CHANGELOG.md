@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.1.2
+
+- Wowhead: each spec's guide is one page. Its ranked per-slot tables are now filed as Pre-raid (they were wrongly shown under Phase 1), its overall table as Phase 1, and its enchant table is merged into the top pick of each slot.
+- The next data update reads Wowhead's guide for every spec.
+
 ## v0.1.1
 
 - Scraper rewritten for the real page layouts: wowtbc.gg cards (Realistic and Full, every phase in the dropdown) and Wowhead's ranked per-slot tables (with item IDs).

@@ -723,7 +723,7 @@ ns.Data = {
     },
     ["Wowhead"] = {
       ["feral-tank-druid"] = {
-        ["p1"] = {
+        ["preraid"] = {
           full = {
             head = {{n="Feralheart Faceguard",id=226801,s="T0.5 Questline",q=4},{n="Warbear Helm",id=252485,s="Warbear Helm",q=4},{n="Mask of the Unforgiven",id=13404,s="The Unforgiven",q=3}},
             neck = {{n="Horn of Ve'han",id=275736,s="Work Well Done",q=3},{n="Amulet of the Darkmoon",id=19491,s="1200 Tickets - Amulet of the Darkmoon",q=4},{n="Beads of Ogre Might",id=22150,s="Falrin's Vendetta T0.5 Questline",q=3}},
@@ -763,7 +763,7 @@ ns.Data = {
         },
       },
       ["survival-melee-hunter"] = {
-        ["p1"] = {
+        ["preraid"] = {
           full = {
             head = {{n="Black Dragonscale Helm",id=252605,s="Black Dragonscale Helm ( Leatherworking ): Rugged Leather x20, Black Dragonscale x40, E...",q=4},{n="Backwood Helm",id=18421,s="Quest ( Dire Maul )",q=3},{n="Beastmaster's Cap",id=22013,s="Quest",q=4},{n="Crown of Tyranny",id=13359,s="Zone Drop ( Stratholme )",q=3},{n="Ragefury Eyepatch",id=11735,s="Hurley Blackbreath ( Blackrock Depths )",q=3},{n="Eye of Rend",id=12587,s="Warchief Rend Blackhand ( Blackrock Spire )",q=3}},
             neck = {{n="Mark of Fordring",id=15411,s="In Dreams ( Western Plaguelands )",q=3},{n="Amulet of the Darkmoon",id=19491,s="1200 Tickets - Amulet of the Darkmoon Gelvas Grimegate : 1200",q=4},{n="Beads of Ogre Might",id=22150,s="Falrin's Vendetta ( Dire Maul )",q=3},{n="Pendant of Celerity",id=22340,s="Lord Valthalak ( Blackrock Spire )",q=3},{n="Nacreous Shell Necklace",id=22403,s="Cannon Master Willey ( Stratholme )",q=3},{n="Star of Mystaria",id=12103,s="Drop",q=3}},

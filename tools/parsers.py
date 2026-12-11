@@ -91,31 +91,85 @@ def _first_panel(table):
     return prev is None
 
 
-def parse_wowhead(html):
-    """Wowhead Forever BiS guide -> (phase_key, {slot: [item, ...]})"""
+def _cell_link_name(cell):
+    a = cell.find("a", href=ITEM_RE) or cell.find("a", href=re.compile(r"spell[=/]"))
+    if a and _text(a):
+        return _text(a), (int(ITEM_RE.search(a["href"]).group(1)) if ITEM_RE.search(a["href"]) else None)
+    t = _text(cell)
+    half = t[: len(t) // 2].strip()
+    if half and t == f"{half} {half}":  # "Name Name" (icon alt text + link text)
+        t = half
+    return t, None
+
+
+def parse_wowhead(html, norm_slot=None):
+    """Wowhead Forever BiS guide (one page per spec) -> {phase_key: {slot: [item, ...]}}
+
+    The page has:
+      * ranked per-slot tables (Rank | Item | Source) under "Best in Slot <slot> for ..." headings:
+        these are the guide's pre-raid picks -> "preraid"
+      * an overall table (Slot | Name | Source) under "Best In Slot Gear for ... in Phase N" or
+        "... Set Overview": the phase's full BiS -> "pN" (p1 when no number is given)
+      * an enchant table (Slot | Enchant | Source), merged into the top item of each slot
+    """
     soup = BeautifulSoup(html, "lxml")
-    phase = "preraid"
+    page_phase = "p1"
     for h in soup.find_all(["h1", "h2"]):
-        t = _text(h)
-        m = re.search(r"phase\s*(\d+)", t, re.I)
-        if m and "best in slot" in t.lower():
-            phase = f"p{m.group(1)}"
+        m = re.search(r"phase\s*(\d+)", _text(h), re.I)
+        if m and "best in slot" in _text(h).lower():
+            page_phase = f"p{m.group(1)}"
             break
-        if re.search(r"pre-?\s?raid", t, re.I) and "best in slot" in t.lower():
-            phase = "preraid"
-            break
-    out, seen = {}, set()
+
+    preraid, overall, enchants, seen = {}, {}, {}, set()
     for table in soup.find_all("table"):
         rows = table.find_all("tr")
-        if len(rows) < 2:
+        if len(rows) < 2 or not _first_panel(table):
             continue
         head = [_text(c).lower() for c in rows[0].find_all(["th", "td"])]
+
+        if "slot" in head and norm_slot is not None:
+            slot_i = head.index("slot")
+            name_i = next((i for i, h in enumerate(head) if h in ("name", "item", "gear")), None)
+            ench_i = next((i for i, h in enumerate(head) if h == "enchant"), None)
+            src_i = next((i for i, h in enumerate(head) if "source" in h), None)
+            target = None
+            if name_i is not None and not overall:
+                target = overall
+            elif ench_i is not None and not enchants:
+                target = enchants
+            if target is None:
+                continue
+            for row in rows[1:]:
+                cells = row.find_all(["td", "th"])
+                if slot_i >= len(cells):
+                    continue
+                slot = _norm_slot(_text(cells[slot_i]), norm_slot)
+                if not slot:
+                    continue
+                if target is enchants:
+                    if ench_i < len(cells):
+                        name, _ = _cell_link_name(cells[ench_i])
+                        if name:
+                            enchants[slot] = name
+                    continue
+                if name_i >= len(cells):
+                    continue
+                name, iid = _cell_link_name(cells[name_i])
+                if not name:
+                    continue
+                entry = {"name": name}
+                if iid:
+                    entry["id"] = iid
+                if src_i is not None and src_i < len(cells) and _text(cells[src_i]) not in ("", "Unknown"):
+                    entry["src"] = _text(cells[src_i])
+                overall.setdefault(slot, []).append(entry)
+            continue
+
         if "item" not in head:
             continue
-        heading_el = table.find_previous(["h2", "h3", "h4"])
-        heading = _text(heading_el)
+        heading = _text(table.find_previous(["h2", "h3", "h4"]))
         slot = _wowhead_slot(heading)
-        if not slot or heading in seen or not _first_panel(table):
+        if not slot or heading in seen:
             continue
         seen.add(heading)
         item_i = head.index("item")
@@ -126,29 +180,33 @@ def parse_wowhead(html):
             if item_i >= len(cells):
                 continue
             a = cells[item_i].find("a", href=ITEM_RE)
-            if not a:
+            if not a or not _text(a):
                 continue
-            name = _text(a)
-            if not name:
-                continue
-            entry = {"name": name, "id": int(ITEM_RE.search(a["href"]).group(1))}
+            entry = {"name": _text(a), "id": int(ITEM_RE.search(a["href"]).group(1))}
             q = re.search(r"\bq(\d)\b", " ".join(a.get("class") or []))
             if q:
                 entry["q"] = int(q.group(1))
-            if src_i is not None and src_i < len(cells):
-                src = _text(cells[src_i])
-                if src:
-                    entry["src"] = src
+            if src_i is not None and src_i < len(cells) and _text(cells[src_i]):
+                entry["src"] = _text(cells[src_i])
             items.append(entry)
         if not items:
             continue
         if slot in ("ring", "trinket"):
             base = "finger" if slot == "ring" else "trinket"
-            out.setdefault(base + "1", items)
-            out.setdefault(base + "2", items[1:] + items[:1] if len(items) > 1 else items)
+            preraid.setdefault(base + "1", items)
+            preraid.setdefault(base + "2", items[1:] + items[:1] if len(items) > 1 else items)
         else:
-            out.setdefault(slot, items)
-    return phase, out
+            preraid.setdefault(slot, items)
+
+    out = {}
+    for phase, slots in (("preraid", preraid), (page_phase, overall)):
+        if not slots:
+            continue
+        for slot, items in slots.items():
+            if slot in enchants and items and "enchant" not in items[0]:
+                items[0] = dict(items[0], enchant=enchants[slot])
+        out[phase] = slots
+    return out
 
 
 # ----------------------------------------------------------------------------- generic tables (Icy Veins, Mobalytics)

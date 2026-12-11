@@ -1,12 +1,9 @@
 {
  "source": "Wowhead",
  "updated": "2026-12-11",
- "phase_names": {
-  "p1": "Phase 1"
- },
  "gear": {
   "feral-tank-druid": {
-   "p1": {
+   "preraid": {
     "realistic": {
      "mainhand": [
       {
@@ -894,7 +891,7 @@
    }
   },
   "survival-melee-hunter": {
-   "p1": {
+   "preraid": {
     "realistic": {
      "head": [
       {

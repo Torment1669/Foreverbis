@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: Forever BIS
+## Notes: Best-in-slot gear, enchants and consumables for WoW Forever from wowtbc.gg, Wowhead, Mobalytics and Icy Veins. Compare lists, Realistic or Full BiS.
+## Author: Torment1669
+## Version: @project-version@
+## SavedVariables: ForeverBISDB
+## SavedVariablesPerCharacter: ForeverBISCharDB
+## IconTexture: Interface\Icons\INV_Chest_Plate16
+## AddonCompartmentFunc: ForeverBIS_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: ForeverBIS_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: ForeverBIS_OnAddonCompartmentLeave
+
+Data\Generated.lua
+Core.lua
+Widgets.lua
+Gear.lua
+Consumables.lua
+MainFrame.lua
+Minimap.lua

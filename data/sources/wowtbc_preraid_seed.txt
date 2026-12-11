@@ -1,0 +1,565 @@
+# wowtbc.gg Warcraft Forever BiS lists, Pre Raid, Realistic filter (site default)
+# Collected 2026-12-11 from https://wowtbc.gg/warcraftforever/bis-list/<spec>/
+# Format: ## <spec-slug>  then  slot | item | enchant (- for none) | source
+# The scheduled GitHub Action replaces this with a full scrape (all phases, Realistic + Full).
+
+## balance-druid
+head | Feralheart Cowl | Arcanum of Focus | Saving the Best for Last (Quest)
+neck | Nacreous Shell Necklace | Enchant Necklace - Spell Power | Cannon Master Willey, Stratholme
+shoulder | Feralheart Spaulders | - | Anthion's Parting Words (Quest)
+back | Arcanoweave Cloak | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Feralheart Vest | Mystic Rugged Armor Kit | Saving the Best for Last (Quest)
+wrist | Feralheart Wraps | Enchant Bracer - Greater Spellpower | An Earnest Proposition (Quest)
+hands | Feralheart Hands | Mystic Rugged Armor Kit | Just Compensation (Quest)
+waist | Belt of the Archmage | - | Tailoring (Crafted)
+legs | Ironfeather Leggings | Arcanum of Focus | Leatherworking (Crafted)
+feet | Feralheart Galoshes | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Rune Band of Wizardry | - | Lord Valthalak, Blackrock Spire: Upper
+finger2 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Weakness Analyzer | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Eye of the Beast | - | For The Horde! / General Drakkisath's Demise (Quest)
+mainhand | Mastersmith's Hammer | Enchant Weapon - Revelation | Goraluk Anvilcrack, Blackrock Spire: Upper
+offhand | Therazane's Touch | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Swarming Idol | - | Pix Xizzix (STV), 50 Tarnished Undermine Real
+
+## feral-tank-druid
+head | Mask of the Unforgiven | Lesser Arcanum of Voracity | The Unforgiven, Stratholme
+neck | Horn of Ve'han | Enchant Necklace - Deflection | Work Well Done (Quest)
+shoulder | Feralheart Pauldrons | - | Anthion's Parting Words (Quest)
+back | Stalwart Cloak | Enchant Cloak - Superior Defense | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Feralheart Armor | Enchant Chest - Major Stamina | Saving the Best for Last (Quest)
+wrist | Feralheart Wristguards | Enchant Bracer - Superior Deflection | An Earnest Proposition (Quest)
+hands | Feralheart Grips | Rugged Armor Kit | Just Compensation (Quest)
+waist | Dinosaur Hide Belt | - | World drop
+legs | Feralheart Legguards | Lesser Arcanum of Voracity | Anthion's Parting Words (Quest)
+feet | Feralheart Treads | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Ring of Protection | - | Hidden Treasures (Quest)
+finger2 | Ouroboros Ring | - | Blackmaw Reclamation (Quest)
+trinket1 | Adaptive Combat Assistant | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+mainhand | Unyielding Maul | Enchant Weapon - Crusader | Mizzle the Crafty, Dire Maul
+ranged | Idol of Brutality | - | Magistrate Barthilas, Stratholme
+
+## feral-dps-druid
+head | Feralheart Cap | Lesser Arcanum of Voracity | Saving the Best for Last (Quest)
+neck | Mark of Fordring | Enchant Necklace - Agility | In Dreams (Quest)
+shoulder | Feralheart Epaulets | - | Anthion's Parting Words (Quest)
+back | Cape of the Black Baron | Enchant Cloak - Agility | Baron Rivendare, Stratholme
+chest | Timbermaw Tunic | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Feralheart Bands | Enchant Bracer - Superior Agility | An Earnest Proposition (Quest)
+hands | Timbermaw Brawlers | Enchant Gloves - Greater Agility | Leatherworking (Crafted)
+waist | Shifter's Belt | - | Pix Xizzix (STV)
+legs | Warbear Woolies | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+feet | Feralheart Walkers | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Cutthroat's Signet | - | Pix Xizzix (STV)
+trinket1 | Blackhand's Breadth | - | For The Horde! / General Drakkisath's Demise (Quest)
+trinket2 | Behemoth Bones | - | Blackmaw Behemoth
+mainhand | The Unstoppable Force | Enchant 2H Weapon - Superior Impact | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Howling Idol | - | Pix Xizzix (STV)
+
+## restoration-druid
+head | Living Crown | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+neck | Dragon's Eye | Enchant Necklace - Healing Power | Shade of Eranikus, The Temple of Atal'Hakkar
+shoulder | Feralheart Mantle | - | Anthion's Parting Words (Quest)
+back | Amplifying Cloak | - | Magister Kalendris, Dire Maul: West
+chest | Embrace of the Wind Serpent | Enchant Chest - Greater Stats | Shade of Hakkar, The Temple of Atal'Hakkar
+wrist | Feralheart Bindings | Enchant Bracer - Superior Spirit | An Earnest Proposition (Quest)
+hands | Feralheart Gauntlets | Mystic Rugged Armor Kit | Just Compensation (Quest)
+waist | Caretaker's Cord | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Devout Skirt | Lesser Arcanum of Voracity | Baron Rivendare, Stratholme
+feet | Feralheart Sandals | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Ring of Nature's Cycles | - | Work Well Done (Quest)
+finger2 | High Clerist's Seal | - | Scarlet High Clerist, Western Plaguelands (Rare Spawn)
+trinket1 | Mindtap Talisman | - | Magister Kalendris, Dire Maul: West
+trinket2 | Serenity Field | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+mainhand | Gift of the Elven Magi | Enchant Weapon - Mighty Spirit | Balnazzar, Stratholme
+offhand | Penelope's Rose | Enchant Off-Hand - Wisdom | Kirtonos the Herald (Quest)
+ranged | Idol of Rejuvenation | - | Mor Grayhoof, Blackrock Spire: Lower
+
+## beast-mastery-hunter
+head | Black Dragonscale Helm | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+neck | Mark of Fordring | Enchant Necklace - Agility | In Dreams (Quest)
+shoulder | Shadowcraft Spaulders | - | Cannon Master Willey, Stratholme
+back | Cape of the Black Baron | Enchant Cloak - Agility | Baron Rivendare, Stratholme
+chest | Dawn Armor | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Beastmaster's Bindings | Enchant Bracer - Superior Agility | An Earnest Proposition (Quest)
+hands | Devilsaur Gauntlets | Enchant Gloves - Greater Agility | Leatherworking (Crafted)
+waist | Marksman's Girdle | - | Urok Doomhowl, Blackrock Spire: Lower
+legs | Devilsaur Leggings | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+feet | Beastmaster's Treads | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Cutthroat's Signet | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Blackhand's Breadth | - | For The Horde! / General Drakkisath's Demise (Quest)
+trinket2 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+mainhand | Beastslayer's Trident | Enchant 2H Weapon - Agility | Mapping the Way Forward / The Dark Crystal (Quest)
+ranged | Eaglehorn Long Bow | SAF-T Ultra Precision Scope | World drop
+
+## marksmanship-hunter
+head | Black Dragonscale Helm | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+neck | Mark of Fordring | Enchant Necklace - Agility | In Dreams (Quest)
+shoulder | Shadowcraft Spaulders | - | Cannon Master Willey, Stratholme
+back | Cape of the Black Baron | Enchant Cloak - Agility | Baron Rivendare, Stratholme
+chest | Dawn Armor | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Beastmaster's Bindings | Enchant Bracer - Superior Agility | An Earnest Proposition (Quest)
+hands | Devilsaur Gauntlets | Enchant Gloves - Greater Agility | Leatherworking (Crafted)
+waist | Marksman's Girdle | - | Urok Doomhowl, Blackrock Spire: Lower
+legs | Devilsaur Leggings | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+feet | Beastmaster's Treads | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Cutthroat's Signet | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Blackhand's Breadth | - | For The Horde! / General Drakkisath's Demise (Quest)
+trinket2 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+mainhand | Beastslayer's Trident | Enchant 2H Weapon - Agility | Mapping the Way Forward / The Dark Crystal (Quest)
+ranged | Eaglehorn Long Bow | SAF-T Ultra Precision Scope | World drop
+
+## survival-hunter
+head | Black Dragonscale Helm | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+neck | Mark of Fordring | Enchant Necklace - Agility | In Dreams (Quest)
+shoulder | Premier Chain Shoulders | - | PvP Honor Vendor
+back | Cape of the Black Baron | Enchant Cloak - Agility | Baron Rivendare, Stratholme
+chest | Dawn Armor | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Beastmaster's Bindings | Enchant Bracer - Superior Agility | An Earnest Proposition (Quest)
+hands | Premier Chain Gauntlets | Enchant Gloves - Greater Agility | PvP Honor Vendor
+waist | Ranger's Belt | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Plaguehound Leggings | Lesser Arcanum of Voracity | Trash drop, Stratholme
+feet | Windreaver Greaves | Enchant Boots - Speed | Kirtonos the Herald, Scholomance
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Cutthroat's Signet | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Blackhand's Breadth | - | For The Horde! / General Drakkisath's Demise (Quest)
+trinket2 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+mainhand | The Blackrock Slicer | Enchant 2H Weapon - Agility | Spirestone Battle Lord, Blackrock Spire: Lower
+ranged | Bloodseeker | SAF-T Ultra Precision Scope | The Legend of Korrak / Korrak the Bloodrager (Quest)
+
+## survival-melee-hunter
+head | Black Dragonscale Helm | Arcanum of Rapidity | Leatherworking (Crafted)
+neck | Mark of Fordring | Enchant Necklace - Agility | In Dreams (Quest)
+shoulder | Bone Golem Shoulders | - | Rattlegore, Scholomance
+back | Cape of the Black Baron | Enchant Cloak - Agility | Baron Rivendare, Stratholme
+chest | Dawn Armor | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Bracers of the Eclipse | Enchant Bracer - Superior Agility | Prince Tortheldrin, Dire Maul: West
+hands | Devilsaur Gauntlets | Enchant Gloves - Greater Agility | Leatherworking (Crafted)
+waist | Ranger's Belt | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Devilsaur Leggings | Arcanum of Rapidity | Leatherworking (Crafted)
+feet | Beastmaster's Treads | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Cutthroat's Signet | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+trinket2 | Blackhand's Breadth | - | For The Horde! / General Drakkisath's Demise (Quest)
+mainhand | Sword of Zeal | Enchant Weapon - Crusader | World drop
+offhand | Distracting Dagger | Enchant Weapon - Agility | Prince Tortheldrin, Dire Maul: West
+ranged | Riphook | SAF-T Ultra Precision Scope | Shadow Hunter Vosh'gajin, Blackrock Spire: Lower
+
+## arcane-mage
+head | Sorcerer's Crown | Arcanum of Focus | Saving the Best for Last (Quest)
+neck | Nacreous Shell Necklace | Enchant Necklace - Spell Power | Cannon Master Willey, Stratholme
+shoulder | Sorcerer's Mantle | - | Anthion's Parting Words (Quest)
+back | Arcanoweave Cloak | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Robe of the Archmage | Enchant Chest - Superior Intellect | Tailoring (Crafted)
+wrist | Sorcerer's Bindings | Enchant Bracer - Greater Spellpower | An Earnest Proposition (Quest)
+hands | Sorcerer's Gauntlets | Mystic Rugged Armor Kit | Just Compensation (Quest)
+waist | Belt of the Archmage | - | Tailoring (Crafted)
+legs | Sorcerer's Leggings | Arcanum of Focus | Anthion's Parting Words (Quest)
+feet | Sorcerer's Sandals | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+finger2 | Songstone of Ironforge | - | The Princess's Surprise (Quest, Alliance)
+trinket1 | Eye of the Beast | - | For The Horde! / General Drakkisath's Demise (Quest)
+trinket2 | Weakness Analyzer | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+mainhand | Sageblade | Enchant Weapon - Revelation | Blacksmithing (Crafted)
+offhand | Therazane's Touch | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Bonecreeper Stylus | - | Darkmaster Gandling, Scholomance
+
+## fire-mage
+head | Sorcerer's Crown | Arcanum of Focus | Saving the Best for Last (Quest)
+neck | Nacreous Shell Necklace | Enchant Necklace - Spell Power | Cannon Master Willey, Stratholme
+shoulder | Sorcerer's Mantle | - | Anthion's Parting Words (Quest)
+back | Arcanoweave Cloak | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Robe of the Archmage | Mystic Rugged Armor Kit | Tailoring (Crafted)
+wrist | Sorcerer's Bindings | Enchant Bracer - Greater Spellpower | An Earnest Proposition (Quest)
+hands | Sorcerer's Gauntlets | Mystic Rugged Armor Kit | Just Compensation (Quest)
+waist | Belt of the Archmage | - | Tailoring (Crafted)
+legs | Sorcerer's Leggings | Arcanum of Focus | Anthion's Parting Words (Quest)
+feet | Sorcerer's Sandals | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+finger2 | Rune Band of Wizardry | - | Lord Valthalak, Blackrock Spire: Upper
+trinket1 | Weakness Analyzer | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Eye of the Beast | - | For The Horde! / General Drakkisath's Demise (Quest)
+mainhand | Sageblade | Enchant Weapon - Revelation | Blacksmithing (Crafted)
+offhand | Tome of Fiery Arcana | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Bonecreeper Stylus | - | Darkmaster Gandling, Scholomance
+
+## frost-mage
+head | Sorcerer's Crown | Arcanum of Focus | Saving the Best for Last (Quest)
+neck | Nacreous Shell Necklace | Enchant Necklace - Spell Power | Cannon Master Willey, Stratholme
+shoulder | Sorcerer's Mantle | - | Anthion's Parting Words (Quest)
+back | Arcanoweave Cloak | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Robe of the Archmage | Mystic Rugged Armor Kit | Tailoring (Crafted)
+wrist | Sorcerer's Bindings | Enchant Bracer - Greater Spellpower | An Earnest Proposition (Quest)
+hands | Sorcerer's Gauntlets | Mystic Rugged Armor Kit | Just Compensation (Quest)
+waist | Belt of the Archmage | - | Tailoring (Crafted)
+legs | Sorcerer's Leggings | Arcanum of Focus | Anthion's Parting Words (Quest)
+feet | Sorcerer's Sandals | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Rune Band of Wizardry | - | Lord Valthalak, Blackrock Spire: Upper
+finger2 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Weakness Analyzer | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Eye of the Beast | - | For The Horde! / General Drakkisath's Demise (Quest)
+mainhand | Sageblade | Enchant Weapon - Revelation | Blacksmithing (Crafted)
+offhand | Tome of the Ice Lord | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Wand of Biting Cold | - | The Legend of Korrak / Korrak the Bloodrager (Quest)
+
+## holy-paladin
+head | Living Crown | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+neck | Animated Chain Necklace | Enchant Necklace - Healing Power | Ramstein the Gorger, Stratholme
+shoulder | Premier Luminous Shoulders | - | PvP Honor Vendor
+back | Hide of the Wild | - | Leatherworking (Crafted)
+chest | Breastplate of Salvation | Enchant Chest - Superior Intellect | Blacksmithing (Crafted)
+wrist | Soulforge Bindings | Enchant Bracer - Healing Power | An Earnest Proposition (Quest, Alliance)
+hands | Premier Luminous Gauntlets | Mystic Rugged Armor Kit | PvP Honor Vendor
+waist | Soulforge Cord | - | Just Compensation (Quest, Alliance)
+legs | Martyr's Legplates | Lesser Arcanum of Voracity | Blacksmithing (Crafted)
+feet | Soulforge Treads | Mystic Rugged Armor Kit | Anthion's Parting Words (Quest, Alliance)
+finger1 | Band of Mending | - | Grand Crusader Dathrohan, Stratholme
+finger2 | Fordring's Seal | - | In Dreams (Quest)
+trinket1 | Mindtap Talisman | - | Magister Kalendris, Dire Maul: West
+trinket2 | Serenity Field | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+mainhand | Hammer of Revitalization | Enchant Weapon - Insight | Isalien, Dire Maul: East
+offhand | Lei of the Lifegiver | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Libram of Economy | - | Pix Xizzix (STV), 50 Tarnished Undermine Real
+
+## protection-paladin
+head | Soulforge Faceguard | Lesser Arcanum of Constitution | Saving the Best for Last (Quest, Alliance)
+neck | Horn of Ve'han | Enchant Necklace - Spell Power | Work Well Done (Quest)
+shoulder | Soulforge Spaulders | - | Anthion's Parting Words (Quest, Alliance)
+back | Stalwart Cloak | Enchant Cloak - Agility | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Soulforge Chestguards | Enchant Chest - Major Stamina | Saving the Best for Last (Quest, Alliance)
+wrist | Soulforge Wristguards | Enchant Bracer - Greater Spellpower | An Earnest Proposition (Quest, Alliance)
+hands | Warder's Gloves | Mystic Rugged Armor Kit | Blacksmithing (Crafted)
+waist | Redeemer's Waistcord | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Soulforge Legguards | Lesser Arcanum of Constitution | Anthion's Parting Words (Quest, Alliance)
+feet | Soulforge Sabatons | Mystic Rugged Armor Kit | Anthion's Parting Words (Quest, Alliance)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Rune Band of Wizardry | - | Lord Valthalak, Blackrock Spire: Upper
+trinket1 | Adaptive Combat Assistant | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+mainhand | Sageblade | Enchant Weapon - Crusader | Blacksmithing (Crafted)
+offhand | The Immovable Object | Enchant Shield - Greater Stamina | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Libram of Fervor | - | World drop
+
+## retribution-paladin
+head | Lionheart Helm | Arcanum of Rapidity | Blacksmithing (Crafted)
+neck | Mark of Fordring | Enchant Necklace - Strength | In Dreams (Quest)
+shoulder | Soulforge Spaulders | - | Anthion's Parting Words (Quest, Alliance)
+back | Arcanoweave Cloak | Enchant Cloak - Agility | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Soulforge Breastplate | Enchant Chest - Greater Stats | Saving the Best for Last (Quest, Alliance)
+wrist | Soulforge Bracers | Enchant Bracer - Greater Spellpower | An Earnest Proposition (Quest, Alliance)
+hands | Soulforge Gauntlets | Enchant Gloves - Greater Strength | Just Compensation (Quest, Alliance)
+waist | Soulforge Belt | - | Just Compensation (Quest, Alliance)
+legs | Pristine Scorpid Leggings | Arcanum of Rapidity | Leatherworking (Crafted)
+feet | Soulforge Warboots | Enchant Boots - Greater Agility | Anthion's Parting Words (Quest, Alliance)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Don Mauricio's Band of Domination | - | Darkmaster Gandling, Scholomance
+trinket1 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+trinket2 | Adaptive Combat Assistant | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+mainhand | The Blackrock Slicer | Enchant Weapon - Crusader | Spirestone Battle Lord, Blackrock Spire: Lower
+ranged | Libram of Fervor | - | World drop
+
+## shockadin-paladin
+head | Stalwart Helm | Arcanum of Rapidity | Blacksmithing (Crafted)
+neck | Nacreous Shell Necklace | Enchant Necklace - Spell Power | Cannon Master Willey, Stratholme
+shoulder | Soulforge Spaulders | - | Anthion's Parting Words (Quest, Alliance)
+back | Arcanoweave Cloak | Enchant Cloak - Agility | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Soulforge Breastplate | Enchant Chest - Greater Stats | Saving the Best for Last (Quest, Alliance)
+wrist | Soulforge Bracers | Enchant Bracer - Greater Spellpower | An Earnest Proposition (Quest, Alliance)
+hands | Soulforge Gauntlets | Enchant Gloves - Greater Strength | Just Compensation (Quest, Alliance)
+waist | Soulforge Belt | - | Just Compensation (Quest, Alliance)
+legs | Pristine Scorpid Leggings | Arcanum of Rapidity | Leatherworking (Crafted)
+feet | Soulforge Warboots | Mystic Rugged Armor Kit | Anthion's Parting Words (Quest, Alliance)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+trinket2 | Smolderweb's Eye | - | Mother Smolderweb, Blackrock Spire: Lower
+mainhand | The Unstoppable Force | Enchant Weapon - Crusader | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Libram of Fervor | - | World drop
+
+## discipline-priest
+head | Virtuous Crown | Lesser Arcanum of Voracity | Saving the Best for Last (Quest)
+neck | Animated Chain Necklace | Enchant Necklace - Healing Power | Ramstein the Gorger, Stratholme
+shoulder | Mooncloth Shoulders | - | Tailoring (Crafted)
+back | Hide of the Wild | - | Leatherworking (Crafted)
+chest | Virtuous Robe | Enchant Chest - Greater Stats | Saving the Best for Last (Quest)
+wrist | Virtuous Bracers | Enchant Bracer - Healing Power | An Earnest Proposition (Quest)
+hands | Virtuous Mitts | Mystic Rugged Armor Kit | Just Compensation (Quest)
+waist | Penitent's Cinch | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Virtuous Skirt | Lesser Arcanum of Voracity | Anthion's Parting Words (Quest)
+feet | Virtuous Sandals | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Band of Mending | - | Grand Crusader Dathrohan, Stratholme
+finger2 | Blessed Band of Light | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Mindtap Talisman | - | Magister Kalendris, Dire Maul: West
+trinket2 | Serenity Field | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+mainhand | Gift of the Elven Magi | Enchant Weapon - Insight | Balnazzar, Stratholme
+offhand | Lei of the Lifegiver | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Wand of Eternal Light | - | Trash drop, Blackrock Depths
+
+## holy-priest
+head | Virtuous Crown | Lesser Arcanum of Voracity | Saving the Best for Last (Quest)
+neck | Animated Chain Necklace | Enchant Necklace - Healing Power | Ramstein the Gorger, Stratholme
+shoulder | Mooncloth Shoulders | - | Tailoring (Crafted)
+back | Hide of the Wild | - | Leatherworking (Crafted)
+chest | Virtuous Robe | Enchant Chest - Greater Stats | Saving the Best for Last (Quest)
+wrist | Virtuous Bracers | Enchant Bracer - Healing Power | An Earnest Proposition (Quest)
+hands | Virtuous Mitts | Mystic Rugged Armor Kit | Just Compensation (Quest)
+waist | Penitent's Cinch | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Virtuous Skirt | Lesser Arcanum of Voracity | Anthion's Parting Words (Quest)
+feet | Virtuous Sandals | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Band of Mending | - | Grand Crusader Dathrohan, Stratholme
+finger2 | Blessed Band of Light | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Mindtap Talisman | - | Magister Kalendris, Dire Maul: West
+trinket2 | Serenity Field | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+mainhand | Gift of the Elven Magi | Enchant Weapon - Insight | Balnazzar, Stratholme
+offhand | Lei of the Lifegiver | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Wand of Eternal Light | - | Trash drop, Blackrock Depths
+
+## shadow-priest
+head | Spellweaver's Turban | Arcanum of Focus | General Drakkisath, Blackrock Spire: Upper
+neck | Nacreous Shell Necklace | Enchant Necklace - Spell Power | Cannon Master Willey, Stratholme
+shoulder | Virtuous Epaulets | - | Anthion's Parting Words (Quest)
+back | Arcanoweave Cloak | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Robe of Winter Night | Mystic Rugged Armor Kit | Tailoring (Crafted)
+wrist | Netherpearl Cuffs | Enchant Bracer - Greater Spellpower | Tailoring (Crafted)
+hands | Gloves of Spell Mastery | Mystic Rugged Armor Kit | Tailoring (Crafted)
+waist | Belt of the Archmage | - | Tailoring (Crafted)
+legs | Leggings of Torment | Arcanum of Focus | Lord Valthalak, Blackrock Spire: Upper
+feet | Virtuous Slippers | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Rune Band of Wizardry | - | Lord Valthalak, Blackrock Spire: Upper
+finger2 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Weakness Analyzer | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Eye of the Beast | - | For The Horde! / General Drakkisath's Demise (Quest)
+mainhand | Blade of the New Moon | Enchant Weapon - Revelation | Immol'thar, Dire Maul: West
+offhand | Tome of Shadow Force | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Skul's Ghastly Touch | - | Skul, Stratholme
+
+## assassination-rogue
+head | Darkmantle Cap | Lesser Arcanum of Voracity | Saving the Best for Last (Quest)
+neck | Mark of Fordring | Enchant Necklace - Agility | In Dreams (Quest)
+shoulder | Stormshroud Shoulders | - | Leatherworking (Crafted)
+back | Cape of the Black Baron | Enchant Cloak - Agility | Baron Rivendare, Stratholme
+chest | Dawn Armor | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Darkmantle Bracers | Enchant Bracer - Superior Agility | An Earnest Proposition (Quest)
+hands | Stormshroud Gloves | Enchant Gloves - Greater Agility | Leatherworking (Crafted)
+waist | Darkmantle Belt | - | Just Compensation (Quest)
+legs | Stormshroud Pants | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+feet | Darkmantle Footpads | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Cutthroat's Signet | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+trinket2 | Hand of Justice | - | Emperor Dagran Thaurissan, Blackrock Depths
+mainhand | Felstriker | Enchant Weapon - Crusader | Warchief Rend Blackhand, Blackrock Spire: Upper
+offhand | Distracting Dagger | Enchant Weapon - Crusader | Prince Tortheldrin, Dire Maul: West
+ranged | Bloodseeker | - | The Legend of Korrak / Korrak the Bloodrager (Quest)
+
+## combat-rogue
+head | Darkmantle Cap | Lesser Arcanum of Voracity | Saving the Best for Last (Quest)
+neck | Mark of Fordring | Enchant Necklace - Agility | In Dreams (Quest)
+shoulder | Darkmantle Spaulders | - | Anthion's Parting Words (Quest)
+back | Cape of the Black Baron | Enchant Cloak - Agility | Baron Rivendare, Stratholme
+chest | Dawn Armor | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Darkmantle Bracers | Enchant Bracer - Superior Agility | An Earnest Proposition (Quest)
+hands | Devilsaur Gauntlets | Enchant Gloves - Greater Agility | Leatherworking (Crafted)
+waist | Assassin's Waistguard | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Devilsaur Leggings | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+feet | Darkmantle Footpads | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Cutthroat's Signet | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+trinket2 | Hand of Justice | - | Emperor Dagran Thaurissan, Blackrock Depths
+mainhand | Persuader | Enchant Weapon - Crusader | Blacksmithing (Crafted)
+offhand | Felstriker | Enchant Weapon - Crusader | Warchief Rend Blackhand, Blackrock Spire: Upper
+ranged | Bloodseeker | - | The Legend of Korrak / Korrak the Bloodrager (Quest)
+
+## subtlety-rogue
+head | Darkmantle Cap | Lesser Arcanum of Voracity | Saving the Best for Last (Quest)
+neck | Mark of Fordring | Enchant Necklace - Agility | In Dreams (Quest)
+shoulder | Darkmantle Spaulders | - | Anthion's Parting Words (Quest)
+back | Cape of the Black Baron | Enchant Cloak - Agility | Baron Rivendare, Stratholme
+chest | Dawn Armor | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Darkmantle Bracers | Enchant Bracer - Superior Agility | An Earnest Proposition (Quest)
+hands | Devilsaur Gauntlets | Enchant Gloves - Greater Agility | Leatherworking (Crafted)
+waist | Assassin's Waistguard | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Devilsaur Leggings | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+feet | Darkmantle Footpads | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Cutthroat's Signet | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+trinket2 | Hand of Justice | - | Emperor Dagran Thaurissan, Blackrock Depths
+mainhand | Persuader | Enchant Weapon - Crusader | Blacksmithing (Crafted)
+offhand | Felstriker | Enchant Weapon - Crusader | Warchief Rend Blackhand, Blackrock Spire: Upper
+ranged | Bloodseeker | - | The Legend of Korrak / Korrak the Bloodrager (Quest)
+
+## elemental-shaman
+head | Coif of The Five Thunders | Arcanum of Focus | Saving the Best for Last (Quest, Horde)
+neck | Nacreous Shell Necklace | Enchant Necklace - Spell Power | Cannon Master Willey, Stratholme
+shoulder | Pauldrons of The Five Thunders | - | Anthion's Parting Words (Quest, Horde)
+back | Arcanoweave Cloak | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Robes of Dark Summons | Mystic Rugged Armor Kit | Impaan the Imprisoner, Blackmaw Hold
+wrist | Bindings of The Five Thunders | Enchant Bracer - Greater Spellpower | An Earnest Proposition (Quest, Horde)
+hands | Gauntlets of The Five Thunders | Mystic Rugged Armor Kit | Just Compensation (Quest, Horde)
+waist | Cord of The Five Thunders | - | Just Compensation (Quest, Horde)
+legs | Ironfeather Leggings | Arcanum of Focus | Leatherworking (Crafted)
+feet | Slippers of The Five Thunders | Enchant Boots - Speed | Anthion's Parting Words (Quest, Horde)
+finger1 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+finger2 | Rune Band of Wizardry | - | Lord Valthalak, Blackrock Spire: Upper
+trinket1 | Royal Seal of Eldre'Thalas | - | Frost Shock and You (Quest)
+trinket2 | Weakness Analyzer | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+mainhand | Witchblade | Enchant Weapon - Revelation | Darkmaster Gandling, Scholomance
+offhand | Therazane's Touch | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Totem of the Storm | - | World drop
+
+## enhancement-shaman
+head | Face of The Five Thunders | Arcanum of Rapidity | Saving the Best for Last (Quest, Horde)
+neck | Nacreous Shell Necklace | Enchant Necklace - Strength | Cannon Master Willey, Stratholme
+shoulder | Pauldrons of The Five Thunders | - | Anthion's Parting Words (Quest, Horde)
+back | Arcanoweave Cloak | Enchant Cloak - Agility | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Chain of The Five Thunders | Enchant Chest - Greater Stats | Saving the Best for Last (Quest, Horde)
+wrist | Bands of The Five Thunders | Enchant Bracer - Superior Strength | An Earnest Proposition (Quest, Horde)
+hands | Fists of The Five Thunders | Enchant Gloves - Minor Haste | Just Compensation (Quest, Horde)
+waist | Girdle of The Five Thunders | - | Just Compensation (Quest, Horde)
+legs | Pristine Scorpid Leggings | Arcanum of Rapidity | Leatherworking (Crafted)
+feet | Bloodmail Boots | Enchant Boots - Speed | Trash drop, Scholomance
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+trinket2 | Blackhand's Breadth | - | For The Horde! / General Drakkisath's Demise (Quest)
+mainhand | The Blackrock Slicer | Enchant Weapon - Crusader | Spirestone Battle Lord, Blackrock Spire: Lower
+ranged | Totem of the Maelstrom | - | Pix Xizzix (STV)
+
+## restoration-shaman
+head | Living Crown | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+neck | Tempest Talisman | Enchant Necklace - Healing Power | Hydrospawn, Dire Maul: East
+shoulder | Mantle of The Five Thunders | - | Anthion's Parting Words (Quest, Horde)
+back | Hide of the Wild | - | Leatherworking (Crafted)
+chest | Tunic of The Five Thunders | Enchant Chest - Superior Intellect | Saving the Best for Last (Quest, Horde)
+wrist | Bracers of The Five Thunders | Enchant Bracer - Healing Power | An Earnest Proposition (Quest, Horde)
+hands | Grasp of The Five Thunders | Mystic Rugged Armor Kit | Just Compensation (Quest, Horde)
+waist | Sash of The Five Thunders | - | Just Compensation (Quest, Horde)
+legs | Legplates of the Chromatic Defier | Lesser Arcanum of Voracity | Legplates of the Chromatic Defier (Quest)
+feet | Greaves of The Five Thunders | Enchant Boots - Speed | Anthion's Parting Words (Quest, Horde)
+finger1 | Band of Mending | - | Grand Crusader Dathrohan, Stratholme
+finger2 | Fordring's Seal | - | In Dreams (Quest)
+trinket1 | Burst of Knowledge | - | Ambassador Flamelash, Blackrock Depths
+trinket2 | Serenity Field | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+mainhand | Gift of the Elven Magi | Enchant Weapon - Insight | Balnazzar, Stratholme
+offhand | Penelope's Rose | Enchant Off-Hand - Wisdom | Kirtonos the Herald (Quest)
+ranged | Totem of Tides | - | Isalien, Dire Maul: East
+
+## affliction-warlock
+head | Spellweaver's Turban | Arcanum of Focus | General Drakkisath, Blackrock Spire: Upper
+neck | Dark Advisor's Pendant | Enchant Necklace - Spell Power | Vectus, Scholomance
+shoulder | Mantle of the Timbermaw | - | Tailoring (Crafted)
+back | Arcanoweave Cloak | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Robe of the Void | Mystic Rugged Armor Kit | Tailoring (Crafted)
+wrist | Sublime Wristguards | Enchant Bracer - Greater Spellpower | Trash drop, Dire Maul
+hands | Felcloth Gloves | Mystic Rugged Armor Kit | Tailoring (Crafted)
+waist | Belt of the Archmage | - | Tailoring (Crafted)
+legs | Leggings of Torment | Arcanum of Focus | Lord Valthalak, Blackrock Spire: Upper
+feet | Omnicast Boots | Enchant Boots - Speed | Golem Lord Argelmach, Blackrock Depths
+finger1 | Songstone of Ironforge | - | The Princess's Surprise (Quest, Alliance)
+finger2 | Don Mauricio's Band of Domination | - | Darkmaster Gandling, Scholomance
+trinket1 | Weakness Analyzer | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Royal Seal of Eldre'Thalas | - | Harnessing Shadows (Quest)
+mainhand | Sageblade | Enchant Weapon - Revelation | Blacksmithing (Crafted)
+offhand | Tome of Shadow Force | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Skul's Ghastly Touch | - | Skul, Stratholme
+
+## demonology-warlock
+head | Spellweaver's Turban | Arcanum of Focus | General Drakkisath, Blackrock Spire: Upper
+neck | Nacreous Shell Necklace | Enchant Necklace - Spell Power | Cannon Master Willey, Stratholme
+shoulder | Mantle of the Timbermaw | - | Tailoring (Crafted)
+back | Arcanoweave Cloak | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Robe of the Void | Mystic Rugged Armor Kit | Tailoring (Crafted)
+wrist | Sublime Wristguards | Enchant Bracer - Greater Spellpower | Trash drop, Dire Maul
+hands | Deathmist Wraps | Mystic Rugged Armor Kit | Just Compensation (Quest)
+waist | Belt of the Archmage | - | Tailoring (Crafted)
+legs | Skyshroud Leggings | Arcanum of Focus | Highlord Omokk, Blackrock Spire: Lower
+feet | Omnicast Boots | Enchant Boots - Speed | Golem Lord Argelmach, Blackrock Depths
+finger1 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+finger2 | Rune Band of Wizardry | - | Lord Valthalak, Blackrock Spire: Upper
+trinket1 | Weakness Analyzer | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Eye of the Beast | - | For The Horde! / General Drakkisath's Demise (Quest)
+mainhand | Sageblade | Enchant Weapon - Revelation | Blacksmithing (Crafted)
+offhand | Tome of Fiery Arcana | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Bonecreeper Stylus | - | Darkmaster Gandling, Scholomance
+
+## destruction-warlock
+head | Spellweaver's Turban | Arcanum of Focus | General Drakkisath, Blackrock Spire: Upper
+neck | Nacreous Shell Necklace | Enchant Necklace - Spell Power | Cannon Master Willey, Stratholme
+shoulder | Mantle of the Timbermaw | - | Tailoring (Crafted)
+back | Arcanoweave Cloak | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Robe of the Void | Mystic Rugged Armor Kit | Tailoring (Crafted)
+wrist | Sublime Wristguards | Enchant Bracer - Greater Spellpower | Trash drop, Dire Maul
+hands | Gloves of Spell Mastery | Mystic Rugged Armor Kit | Tailoring (Crafted)
+waist | Belt of the Archmage | - | Tailoring (Crafted)
+legs | Skyshroud Leggings | Arcanum of Focus | Highlord Omokk, Blackrock Spire: Lower
+feet | Omnicast Boots | Enchant Boots - Speed | Golem Lord Argelmach, Blackrock Depths
+finger1 | Rune Band of Wizardry | - | Lord Valthalak, Blackrock Spire: Upper
+finger2 | Channeler's Ring | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Weakness Analyzer | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Royal Seal of Eldre'Thalas | - | Harnessing Shadows (Quest)
+mainhand | Sageblade | Enchant Weapon - Revelation | Blacksmithing (Crafted)
+offhand | Therazane's Touch | Enchant Off-Hand - Wisdom | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Bonecreeper Stylus | - | Darkmaster Gandling, Scholomance
+
+## arms-warrior
+head | Lionheart Helm | Lesser Arcanum of Voracity | Blacksmithing (Crafted)
+neck | Mark of Fordring | Enchant Necklace - Strength | In Dreams (Quest)
+shoulder | Dark Warder's Pauldrons | - | Warder Stilgiss, Blackrock Depths
+back | Howler's Furs | Enchant Cloak - Agility | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Timbermaw Tunic | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Battleborn Armbraces | Enchant Bracer - Superior Strength | Warchief Rend Blackhand, Blackrock Spire: Upper
+hands | Devilsaur Gauntlets | Enchant Gloves - Greater Strength | Leatherworking (Crafted)
+waist | Valiant's Waistguard | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Devilsaur Leggings | Lesser Arcanum of Voracity | Leatherworking (Crafted)
+feet | Battleboots of Heroism | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Engraved Band | - | Blackmaw Reclamation (Quest)
+trinket1 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+trinket2 | Hand of Justice | - | Emperor Dagran Thaurissan, Blackrock Depths
+mainhand | Arcanite Champion | Enchant Weapon - Crusader | Blacksmithing (Crafted)
+ranged | Bloodseeker | - | The Legend of Korrak / Korrak the Bloodrager (Quest)
+
+## fury-warrior
+head | Lionheart Helm | Arcanum of Rapidity | Blacksmithing (Crafted)
+neck | Mark of Fordring | Enchant Necklace - Strength | In Dreams (Quest)
+shoulder | Dark Warder's Pauldrons | - | Warder Stilgiss, Blackrock Depths
+back | Cape of the Black Baron | Enchant Cloak - Agility | Baron Rivendare, Stratholme
+chest | Timbermaw Tunic | Enchant Chest - Greater Stats | Leatherworking (Crafted)
+wrist | Battleborn Armbraces | Enchant Bracer - Superior Strength | Warchief Rend Blackhand, Blackrock Spire: Upper
+hands | Devilsaur Gauntlets | Enchant Gloves - Greater Strength | Leatherworking (Crafted)
+waist | Valiant's Waistguard | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Devilsaur Leggings | Arcanum of Rapidity | Leatherworking (Crafted)
+feet | Battleboots of Heroism | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Engraved Band | - | Blackmaw Reclamation (Quest)
+trinket1 | Heart of Wyrmthalak | - | Overlord Wyrmthalak, Blackrock Spire: Lower
+trinket2 | Blackhand's Breadth | - | For The Horde! / General Drakkisath's Demise (Quest)
+mainhand | Persuader | Enchant Weapon - Crusader | Blacksmithing (Crafted)
+offhand | Felstriker | Enchant Weapon - Crusader | Warchief Rend Blackhand, Blackrock Spire: Upper
+ranged | Bloodseeker | - | The Legend of Korrak / Korrak the Bloodrager (Quest)
+
+## protection-warrior
+head | Faceguard of Heroism | Lesser Arcanum of Constitution | Saving the Best for Last (Quest)
+neck | Horn of Ve'han | Enchant Necklace - Agility | Work Well Done (Quest)
+shoulder | Pauldrons of Heroism | - | Anthion's Parting Words (Quest)
+back | Stalwart Cloak | Enchant Cloak - Agility | Pix Xizzix (STV), 75 Tarnished Undermine Real
+chest | Breastplate of Heroism | Enchant Chest - Major Stamina | Saving the Best for Last (Quest)
+wrist | Wristguards of Heroism | Enchant Bracer - Superior Stamina | An Earnest Proposition (Quest)
+hands | Handguards of Heroism | Enchant Gloves - Greater Strength | Just Compensation (Quest)
+waist | Valiant's Waistguard | - | Pix Xizzix (STV), 100 Tarnished Undermine Real
+legs | Handcrafted Mastersmith Leggings | Lesser Arcanum of Constitution | Goraluk Anvilcrack, Blackrock Spire: Upper
+feet | Sabatons of Heroism | Enchant Boots - Speed | Anthion's Parting Words (Quest)
+finger1 | Don Julio's Band | - | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+finger2 | Cutthroat's Signet | - | Pix Xizzix (STV), 75 Tarnished Undermine Real
+trinket1 | Adaptive Combat Assistant | - | Pix Xizzix (STV), 125 Tarnished Undermine Real
+trinket2 | Royal Seal of Eldre'Thalas | - | Codex of Defense (Quest)
+mainhand | Persuader | Enchant Weapon - Crusader | Blacksmithing (Crafted)
+offhand | The Immovable Object | Enchant Shield - Greater Stamina | Stormpike Guard / Frostwolf Clan - Exalted (Reputation)
+ranged | Satyr's Bow | - | Zevrim Thornhoof, Dire Maul: East

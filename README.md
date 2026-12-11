@@ -62,6 +62,6 @@ lua5.1 tools/test_addon.lua legacy   # same, without the modern dropdown/tooltip
 bash tools/package.sh v0.1.0         # build the release zip
 ```
 
-Release: push a tag `vX.Y.Z` and the **Release** workflow builds the zip and publishes it.
+Release: bump `VERSION` and push to `main`. The **Release** workflow tests the addon, builds the zip and publishes the `v<VERSION>` release. Pushing a `v*` tag works too.
 
 BiS lists are the work of the sites named above. This is a personal project for friends and isn't affiliated with any of them or with Blizzard.

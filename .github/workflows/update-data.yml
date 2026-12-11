@@ -63,16 +63,15 @@ jobs:
             echo "No data changes."
             exit 0
           fi
-          LAST=$(git tag --list 'v*' --sort=-v:refname | head -n1)
-          LAST=${LAST:-v0.1.0}
-          IFS=. read -r MAJ MIN PAT <<< "${LAST#v}"
-          TAG="v$MAJ.$MIN.$((PAT + 1))"
+          IFS=. read -r MAJ MIN PAT < <(tr -d ' \n' < VERSION)
+          NEW="$MAJ.$MIN.$((PAT + 1))"
+          echo "$NEW" > VERSION
+          TAG="v$NEW"
           git config user.name "forever-bis-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data ForeverBIS/Data
+          git add data ForeverBIS/Data VERSION
           git commit -m "Update BiS data ($(date -u +%F))"
-          git tag "$TAG"
-          git push origin HEAD --tags
+          git push origin HEAD
           ZIP=$(bash tools/package.sh "$TAG")
-          gh release create "$TAG" "$ZIP" --title "Forever BIS $TAG" \
+          gh release create "$TAG" "$ZIP" --target "$(git rev-parse HEAD)" --title "Forever BIS $TAG" \
             --notes "Automatic BiS data update for $(date -u +%F)."

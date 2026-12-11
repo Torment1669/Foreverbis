@@ -96,7 +96,10 @@ end
 -- icon, quality (may be nil until the client has the item cached)
 function ns.ItemVisual(entry)
     local id = ns.ItemID(entry)
-    if not id then return nil, nil end
+    if not id then
+        -- data from the site: icon file name and quality, before the client knows the item
+        return entry.i and ("Interface\\Icons\\" .. entry.i) or nil, entry.q
+    end
     local GetItemInfo = ItemAPI("GetItemInfo")
     local quality, icon
     if GetItemInfo then
@@ -113,7 +116,8 @@ function ns.ItemVisual(entry)
     if not quality and C_Item and C_Item.RequestLoadItemDataByID then
         pcall(C_Item.RequestLoadItemDataByID, id)
     end
-    return icon, quality
+    if not icon and entry.i then icon = "Interface\\Icons\\" .. entry.i end
+    return icon, quality or entry.q
 end
 
 function ns.QualityColor(q)

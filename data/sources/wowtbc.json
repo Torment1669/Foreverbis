@@ -1,0 +1,4206 @@
+{
+ "source": "wowtbc.gg",
+ "updated": "2026-12-11",
+ "phase_names": {
+  "preraid": "Pre-raid"
+ },
+ "gear": {
+  "holy-paladin": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Living Crown",
+       "q": 4,
+       "icon": "inv_helmet_32",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Animated Chain Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_01",
+       "enchant": "Enchant Necklace - Healing Power",
+       "src": "Ramstein the Gorger - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Premier Luminous Shoulders",
+       "q": 3,
+       "icon": "inv_shoulder_28",
+       "src": "PvP - Honor Vendor"
+      }
+     ],
+     "back": [
+      {
+       "name": "Hide of the Wild",
+       "q": 4,
+       "icon": "inv_misc_cape_01",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Breastplate of Salvation",
+       "q": 4,
+       "icon": "inv_chest_plate09",
+       "enchant": "Enchant Chest - Superior Intellect",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Soulforge Bindings",
+       "q": 3,
+       "icon": "inv_bracer_14",
+       "enchant": "Enchant Bracer - Healing Power",
+       "src": "An Earnest Proposition - Quest (Alliance)"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Premier Luminous Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_29",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "PvP - Honor Vendor"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Soulforge Cord",
+       "q": 3,
+       "icon": "inv_belt_11",
+       "src": "Just Compensation - Quest (Alliance)"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Martyr's Legplates",
+       "q": 4,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Soulforge Treads",
+       "q": 4,
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Anthion's Parting Words - Quest (Alliance)"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Band of Mending",
+       "q": 3,
+       "src": "Grand Crusader Dathrohan - Stratholme"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Fordring's Seal",
+       "q": 3,
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Mindtap Talisman",
+       "q": 3,
+       "src": "Magister Kalendris - Dire Maul: West"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Serenity Field",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Hammer of Revitalization",
+       "q": 3,
+       "enchant": "Enchant Weapon - Insight",
+       "src": "Isalien - Dire Maul: East"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Lei of the Lifegiver",
+       "q": 4,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Libram of Economy",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 50 Tarnished Undermine Real"
+      }
+     ]
+    }
+   }
+  },
+  "subtlety-rogue": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Shadowcraft Cap",
+       "q": 3,
+       "icon": "inv_helmet_41",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Agility",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Shadowcraft Spaulders",
+       "q": 3,
+       "icon": "inv_shoulder_07",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "q": 3,
+       "icon": "inv_misc_cape_20",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Shadowcraft Tunic",
+       "q": 3,
+       "icon": "inv_chest_leather_07",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Bracers of the Eclipse",
+       "q": 3,
+       "icon": "inv_bracer_07",
+       "enchant": "Enchant Bracer - Superior Agility",
+       "src": "Prince Tortheldrin - Dire Maul: West"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Agility",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Shadowcraft Belt",
+       "q": 3,
+       "icon": "inv_belt_03",
+       "src": "Trash drop - Blackrock Spire"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Shadowcraft Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Rattlegore - Scholomance"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Blackstone Ring",
+       "q": 3,
+       "src": "Princess Theradras - Maraudon"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Hand of Justice",
+       "q": 3,
+       "src": "Emperor Dagran Thaurissan - Blackrock Depths"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Bagh Nakh",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Distracting Dagger",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Prince Tortheldrin - Dire Maul: West"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Bloodseeker",
+       "q": 3,
+       "src": "The Legend of Korrak / Korrak the Bloodrager / Hero of the Stormpike / Hero of the Frostwolf - Quest"
+      }
+     ]
+    }
+   }
+  },
+  "assassination-rogue": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Eye of Rend",
+       "q": 3,
+       "icon": "inv_helmet_46",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Warchief Rend Blackhand - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Agility",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Shadowcraft Spaulders",
+       "q": 3,
+       "icon": "inv_shoulder_07",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "q": 3,
+       "icon": "inv_misc_cape_20",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Stormshroud Armor",
+       "q": 3,
+       "icon": "inv_chest_leather_08",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Bracers of the Eclipse",
+       "q": 3,
+       "icon": "inv_bracer_07",
+       "enchant": "Enchant Bracer - Superior Agility",
+       "src": "Prince Tortheldrin - Dire Maul: West"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Stormshroud Gloves",
+       "q": 3,
+       "icon": "inv_gauntlets_05",
+       "enchant": "Enchant Gloves - Greater Agility",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Shadowcraft Belt",
+       "q": 3,
+       "icon": "inv_belt_03",
+       "src": "Trash drop - Blackrock Spire"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Stormshroud Pants",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Shadowcraft Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Rattlegore - Scholomance"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Tarnished Elven Ring",
+       "q": 3,
+       "src": "Mizzle the Crafty - Dire Maul"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Hand of Justice",
+       "q": 3,
+       "src": "Emperor Dagran Thaurissan - Blackrock Depths"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Pip's Skinner",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "The Beast - Blackrock Spire: Upper"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Distracting Dagger",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Prince Tortheldrin - Dire Maul: West"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Satyr's Bow",
+       "q": 3,
+       "src": "Zevrim Thornhoof - Dire Maul: East"
+      }
+     ]
+    }
+   }
+  },
+  "retribution-paladin": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Lionheart Helm",
+       "q": 4,
+       "icon": "inv_helmet_36",
+       "enchant": "Arcanum of Rapidity",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Strength",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Soulforge Spaulders",
+       "q": 3,
+       "icon": "inv_shoulder_10",
+       "src": "Anthion's Parting Words - Quest (Alliance)"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Soulforge Breastplate",
+       "q": 4,
+       "icon": "inv_chest_plate03",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Saving the Best for Last - Quest (Alliance)"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Soulforge Bracers",
+       "q": 3,
+       "icon": "inv_bracer_14",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "An Earnest Proposition - Quest (Alliance)"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Soulforge Gauntlets",
+       "q": 4,
+       "icon": "inv_gauntlets_19",
+       "enchant": "Enchant Gloves - Greater Strength",
+       "src": "Just Compensation - Quest (Alliance)"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Soulforge Belt",
+       "q": 3,
+       "icon": "inv_belt_11",
+       "src": "Just Compensation - Quest (Alliance)"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Pristine Scorpid Leggings",
+       "q": 4,
+       "enchant": "Arcanum of Rapidity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Soulforge Warboots",
+       "q": 4,
+       "enchant": "Enchant Boots - Greater Agility",
+       "src": "Anthion's Parting Words - Quest (Alliance)"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Julio's Band",
+       "q": 4,
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Don Mauricio's Band of Domination",
+       "q": 3,
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Adaptive Combat Assistant",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "The Blackrock Slicer",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Spirestone Battle Lord - Blackrock Spire: Lower"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Libram of Fervor",
+       "q": 3,
+       "src": "World drop"
+      }
+     ]
+    }
+   }
+  },
+  "elemental-shaman": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Coif of The Five Thunders",
+       "q": 4,
+       "icon": "inv_helmet_04",
+       "enchant": "Arcanum of Focus",
+       "src": "Saving the Best for Last - Quest (Horde)"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Pauldrons of The Five Thunders",
+       "q": 3,
+       "icon": "inv_shoulder_29",
+       "src": "Anthion's Parting Words - Quest (Horde)"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robes of Dark Summons",
+       "q": 3,
+       "icon": "inv_chest_cloth_25",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Impaan the Imprisoner - Blackmaw Hold"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Bindings of The Five Thunders",
+       "q": 3,
+       "icon": "inv_bracer_02",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "An Earnest Proposition - Quest (Horde)"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Gauntlets of The Five Thunders",
+       "q": 4,
+       "icon": "inv_gauntlets_11",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Just Compensation - Quest (Horde)"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Cord of The Five Thunders",
+       "q": 3,
+       "icon": "inv_belt_16",
+       "src": "Just Compensation - Quest (Horde)"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Ironfeather Leggings",
+       "q": 4,
+       "enchant": "Arcanum of Focus",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Slippers of The Five Thunders",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest (Horde)"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Rune Band of Wizardry",
+       "q": 3,
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Royal Seal of Eldre'Thalas",
+       "q": 3,
+       "src": "Frost Shock and You - Quest"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Weakness Analyzer",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Witchblade",
+       "q": 3,
+       "enchant": "Enchant Weapon - Revelation",
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Therazane's Touch",
+       "q": 4,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Totem of the Storm",
+       "q": 3,
+       "src": "World drop"
+      }
+     ]
+    }
+   }
+  },
+  "shockadin-paladin": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Spellweaver's Turban",
+       "q": 3,
+       "icon": "inv_helmet_62",
+       "enchant": "Arcanum of Rapidity",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Mantle of the Timbermaw",
+       "q": 3,
+       "icon": "inv_shoulder_19",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Ogre Forged Hauberk",
+       "q": 3,
+       "icon": "inv_chest_chain_12",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Gordok Mastiff - Dire Maul"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Battleborn Armbraces",
+       "q": 3,
+       "icon": "inv_bracer_17",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "Warchief Rend Blackhand - Blackrock Spire: Upper"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Strength",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Girdle of Insight",
+       "q": 3,
+       "icon": "inv_belt_26",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Rapidity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Bloodmail Boots",
+       "q": 3,
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Trash drop - Scholomance"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Mauricio's Band of Domination",
+       "q": 3,
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Smolderweb's Eye",
+       "q": 3,
+       "src": "Mother Smolderweb - Blackrock Spire: Lower"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "The Blackrock Slicer",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Spirestone Battle Lord - Blackrock Spire: Lower"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Libram of Law",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 50 Tarnished Undermine Real"
+      }
+     ]
+    }
+   }
+  },
+  "arcane-mage": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Spellweaver's Turban",
+       "q": 3,
+       "icon": "inv_helmet_62",
+       "enchant": "Arcanum of Focus",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Mantle of the Timbermaw",
+       "q": 3,
+       "icon": "inv_shoulder_19",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robes of Dark Summons",
+       "q": 3,
+       "icon": "inv_chest_cloth_25",
+       "enchant": "Enchant Chest - Superior Intellect",
+       "src": "Impaan the Imprisoner - Blackmaw Hold"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Magister's Bindings",
+       "q": 3,
+       "icon": "inv_jewelry_ring_23",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "Trash drop - Blackrock Spire"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Hands of Power",
+       "q": 3,
+       "icon": "inv_gauntlets_14",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Quartermaster Zigris - Blackrock Spire: Lower"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Magister's Belt",
+       "q": 3,
+       "icon": "inv_belt_08",
+       "src": "Trash drop - Stratholme"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Magister's Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Focus",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Kayser's Boots of Precision",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "War Master Voone - Blackrock Spire: Lower"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Songstone of Ironforge",
+       "q": 3,
+       "src": "The Princess's Surprise - Quest (Alliance)"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Eye of the Beast",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Weakness Analyzer",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Witchblade",
+       "q": 3,
+       "enchant": "Enchant Weapon - Revelation",
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Obsidian Bauble",
+       "q": 3,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Pusillin - Dire Maul: East"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Bonecreeper Stylus",
+       "q": 3,
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ]
+    }
+   }
+  },
+  "discipline-priest": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Virtuous Crown",
+       "q": 4,
+       "icon": "inv_crown_01",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Saving the Best for Last - Quest"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Animated Chain Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_01",
+       "enchant": "Enchant Necklace - Healing Power",
+       "src": "Ramstein the Gorger - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Mooncloth Shoulders",
+       "q": 3,
+       "icon": "inv_shoulder_02",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "back": [
+      {
+       "name": "Hide of the Wild",
+       "q": 4,
+       "icon": "inv_misc_cape_01",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Virtuous Robe",
+       "q": 4,
+       "icon": "inv_chest_cloth_11",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Saving the Best for Last - Quest"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Virtuous Bracers",
+       "q": 3,
+       "icon": "inv_belt_31",
+       "enchant": "Enchant Bracer - Healing Power",
+       "src": "An Earnest Proposition - Quest"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Virtuous Mitts",
+       "q": 4,
+       "icon": "inv_gauntlets_14",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Just Compensation - Quest"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Penitent's Cinch",
+       "q": 4,
+       "icon": "inv_belt_37b",
+       "src": "Pix Xizzix (STV) - 100 Tarnished Undermine Real"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Virtuous Skirt",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Virtuous Sandals",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Band of Mending",
+       "q": 3,
+       "src": "Grand Crusader Dathrohan - Stratholme"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Blessed Band of Light",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Mindtap Talisman",
+       "q": 3,
+       "src": "Magister Kalendris - Dire Maul: West"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Serenity Field",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Gift of the Elven Magi",
+       "q": 3,
+       "enchant": "Enchant Weapon - Insight",
+       "src": "Balnazzar - Stratholme"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Lei of the Lifegiver",
+       "q": 4,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Wand of Eternal Light",
+       "q": 3,
+       "src": "Trash drop - Blackrock Depths"
+      }
+     ]
+    }
+   }
+  },
+  "frost-mage": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Spellweaver's Turban",
+       "q": 3,
+       "icon": "inv_helmet_62",
+       "enchant": "Arcanum of Focus",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Boreal Mantle",
+       "q": 3,
+       "icon": "inv_shoulder_02",
+       "src": "Warder Stilgiss - Blackrock Depths"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robes of Dark Summons",
+       "q": 3,
+       "icon": "inv_chest_cloth_25",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Impaan the Imprisoner - Blackmaw Hold"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Sublime Wristguards",
+       "q": 3,
+       "icon": "inv_bracer_13",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "Trash drop - Dire Maul"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Hands of Power",
+       "q": 3,
+       "icon": "inv_gauntlets_14",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Quartermaster Zigris - Blackrock Spire: Lower"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Ban'thok Sash",
+       "q": 3,
+       "icon": "inv_belt_29",
+       "src": "Ok'thor the Breaker - Blackrock Depths"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Skyshroud Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Focus",
+       "src": "Highlord Omokk - Blackrock Spire: Lower"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Riptide Shoes",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Hydrospawn - Dire Maul: East"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Rune Band of Wizardry",
+       "q": 3,
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Weakness Analyzer",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Eye of the Beast",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Staff of Sorrow",
+       "q": 3,
+       "enchant": "Enchant Weapon - Revelation",
+       "src": "Mopes - Blackmaw Hold"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Wand of Biting Cold",
+       "q": 3,
+       "src": "The Legend of Korrak / Korrak the Bloodrager / Hero of the Stormpike / Hero of the Frostwolf - Quest"
+      }
+     ]
+    }
+   }
+  },
+  "balance-druid": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Spellweaver's Turban",
+       "q": 3,
+       "icon": "inv_helmet_62",
+       "enchant": "Arcanum of Focus",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Mantle of the Timbermaw",
+       "q": 3,
+       "icon": "inv_shoulder_19",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robes of Dark Summons",
+       "q": 3,
+       "icon": "inv_chest_cloth_25",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Impaan the Imprisoner - Blackmaw Hold"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Sublime Wristguards",
+       "q": 3,
+       "icon": "inv_bracer_13",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "Trash drop - Dire Maul"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Gloves of the Greatfather",
+       "q": 2,
+       "icon": "inv_gauntlets_21",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Ban'thok Sash",
+       "q": 3,
+       "icon": "inv_belt_29",
+       "src": "Ok'thor the Breaker - Blackrock Depths"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Skyshroud Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Focus",
+       "src": "Highlord Omokk - Blackrock Spire: Lower"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Waterspout Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Hydrospawn - Dire Maul: East"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Rune Band of Wizardry",
+       "q": 3,
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Weakness Analyzer",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Eye of the Beast",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Mastersmith's Hammer",
+       "q": 3,
+       "enchant": "Enchant Weapon - Revelation",
+       "src": "Goraluk Anvilcrack - Blackrock Spire: Upper"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Obsidian Bauble",
+       "q": 3,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Pusillin - Dire Maul: East"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Swarming Idol",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 50 Tarnished Undermine Real"
+      }
+     ]
+    }
+   }
+  },
+  "feral-tank-druid": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Mask of the Unforgiven",
+       "q": 3,
+       "icon": "inv_misc_bandana_01",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "The Unforgiven - Stratholme"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Horn of Ve'han",
+       "q": 3,
+       "icon": "inv_misc_horn_03",
+       "enchant": "Enchant Necklace - Deflection",
+       "src": "Work Well Done - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Feralheart Pauldrons",
+       "q": 3,
+       "icon": "inv_shoulder_01",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "back": [
+      {
+       "name": "Stalwart Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_16",
+       "enchant": "Enchant Cloak - Superior Defense",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Feralheart Armor",
+       "q": 4,
+       "icon": "inv_chest_plate06",
+       "enchant": "Enchant Chest - Major Stamina",
+       "src": "Saving the Best for Last - Quest"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Feralheart Wristguards",
+       "q": 3,
+       "icon": "inv_bracer_09",
+       "enchant": "Enchant Bracer - Superior Deflection",
+       "src": "An Earnest Proposition - Quest"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Feralheart Grips",
+       "q": 4,
+       "icon": "inv_gauntlets_17",
+       "enchant": "Rugged Armor Kit",
+       "src": "Just Compensation - Quest"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Dinosaur Hide Belt",
+       "q": 3,
+       "icon": "inv_belt_09",
+       "src": "World drop"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Feralheart Legguards",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Feralheart Treads",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Ring of Protection",
+       "q": 3,
+       "src": "Hidden Treasures - Quest"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Ouroboros Ring",
+       "q": 3,
+       "src": "Blackmaw Reclamation - Quest"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Adaptive Combat Assistant",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Unyielding Maul",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Mizzle the Crafty - Dire Maul"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Idol of Brutality",
+       "q": 3,
+       "src": "Magistrate Barthilas - Stratholme"
+      }
+     ]
+    }
+   }
+  },
+  "arms-warrior": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Lionheart Helm",
+       "q": 4,
+       "icon": "inv_helmet_36",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Strength",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Dark Warder's Pauldrons",
+       "q": 3,
+       "icon": "inv_shoulder_07",
+       "src": "Warder Stilgiss - Blackrock Depths"
+      }
+     ],
+     "back": [
+      {
+       "name": "Howler's Furs",
+       "q": 3,
+       "icon": "inv_misc_cape_10",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Timbermaw Tunic",
+       "q": 4,
+       "icon": "inv_chest_fur",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Battleborn Armbraces",
+       "q": 3,
+       "icon": "inv_bracer_17",
+       "enchant": "Enchant Bracer - Superior Strength",
+       "src": "Warchief Rend Blackhand - Blackrock Spire: Upper"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Strength",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Valiant's Waistguard",
+       "q": 4,
+       "icon": "inv_belt_33",
+       "src": "Pix Xizzix (STV) - 100 Tarnished Undermine Real"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Battleboots of Heroism",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Julio's Band",
+       "q": 4,
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Engraved Band",
+       "q": 3,
+       "src": "Blackmaw Reclamation - Quest"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Hand of Justice",
+       "q": 3,
+       "src": "Emperor Dagran Thaurissan - Blackrock Depths"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Arcanite Champion",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Bloodseeker",
+       "q": 3,
+       "src": "The Legend of Korrak / Korrak the Bloodrager / Hero of the Stormpike / Hero of the Frostwolf - Quest"
+      }
+     ]
+    }
+   }
+  },
+  "marksmanship-hunter": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Black Dragonscale Helm",
+       "q": 4,
+       "icon": "inv_helmet_09",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Agility",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Shadowcraft Spaulders",
+       "q": 3,
+       "icon": "inv_shoulder_07",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "q": 3,
+       "icon": "inv_misc_cape_20",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Dawn Armor",
+       "q": 4,
+       "icon": "inv_chest_leather_08",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Beastmaster's Bindings",
+       "q": 3,
+       "icon": "inv_bracer_17",
+       "enchant": "Enchant Bracer - Superior Agility",
+       "src": "An Earnest Proposition - Quest"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Agility",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Marksman's Girdle",
+       "q": 3,
+       "icon": "inv_belt_18",
+       "src": "Urok Doomhowl - Blackrock Spire: Lower"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Beastmaster's Treads",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Julio's Band",
+       "q": 4,
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Blackhand's Breadth",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Beastslayer's Trident",
+       "q": 3,
+       "enchant": "Enchant 2H Weapon - Agility",
+       "src": "Mapping the Way Forward / The Dark Crystal - Quest"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Eaglehorn Long Bow",
+       "q": 3,
+       "enchant": "SAF-T Ultra Precision Scope",
+       "src": "World drop"
+      }
+     ]
+    }
+   }
+  },
+  "restoration-shaman": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Living Crown",
+       "q": 4,
+       "icon": "inv_helmet_32",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Tempest Talisman",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_03",
+       "enchant": "Enchant Necklace - Healing Power",
+       "src": "Hydrospawn - Dire Maul: East"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Mantle of The Five Thunders",
+       "q": 3,
+       "icon": "inv_shoulder_29",
+       "src": "Anthion's Parting Words - Quest (Horde)"
+      }
+     ],
+     "back": [
+      {
+       "name": "Hide of the Wild",
+       "q": 4,
+       "icon": "inv_misc_cape_01",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Tunic of The Five Thunders",
+       "q": 4,
+       "icon": "inv_chest_chain_11",
+       "enchant": "Enchant Chest - Superior Intellect",
+       "src": "Saving the Best for Last - Quest (Horde)"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Bracers of The Five Thunders",
+       "q": 3,
+       "icon": "inv_bracer_02",
+       "enchant": "Enchant Bracer - Healing Power",
+       "src": "An Earnest Proposition - Quest (Horde)"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Grasp of The Five Thunders",
+       "q": 4,
+       "icon": "inv_gauntlets_11",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Just Compensation - Quest (Horde)"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Sash of The Five Thunders",
+       "q": 3,
+       "icon": "inv_belt_16",
+       "src": "Just Compensation - Quest (Horde)"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Legplates of the Chromatic Defier",
+       "q": 4,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Legplates of the Chromatic Defier - Quest"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Greaves of The Five Thunders",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest (Horde)"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Band of Mending",
+       "q": 3,
+       "src": "Grand Crusader Dathrohan - Stratholme"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Fordring's Seal",
+       "q": 3,
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Burst of Knowledge",
+       "q": 3,
+       "src": "Ambassador Flamelash - Blackrock Depths"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Serenity Field",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Gift of the Elven Magi",
+       "q": 3,
+       "enchant": "Enchant Weapon - Insight",
+       "src": "Balnazzar - Stratholme"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Penelope's Rose",
+       "q": 3,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Kirtonos the Herald - Quest"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Totem of Tides",
+       "q": 3,
+       "src": "Isalien - Dire Maul: East"
+      }
+     ]
+    }
+   }
+  },
+  "destruction-warlock": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Spellweaver's Turban",
+       "q": 3,
+       "icon": "inv_helmet_62",
+       "enchant": "Arcanum of Focus",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Mantle of the Timbermaw",
+       "q": 3,
+       "icon": "inv_shoulder_19",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robes of Dark Summons",
+       "q": 3,
+       "icon": "inv_chest_cloth_25",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Impaan the Imprisoner - Blackmaw Hold"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Sublime Wristguards",
+       "q": 3,
+       "icon": "inv_bracer_13",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "Trash drop - Dire Maul"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Premier Felweave Gloves",
+       "q": 3,
+       "icon": "inv_gauntlets_19",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "PvP - Honor Vendor"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Ban'thok Sash",
+       "q": 3,
+       "icon": "inv_belt_29",
+       "src": "Ok'thor the Breaker - Blackrock Depths"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Skyshroud Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Focus",
+       "src": "Highlord Omokk - Blackrock Spire: Lower"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Premier Felweave Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "PvP - Honor Vendor"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Rune Band of Wizardry",
+       "q": 3,
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Weakness Analyzer",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Royal Seal of Eldre'Thalas",
+       "q": 3,
+       "src": "Harnessing Shadows - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Witchblade",
+       "q": 3,
+       "enchant": "Enchant Weapon - Revelation",
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Obsidian Bauble",
+       "q": 3,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Pusillin - Dire Maul: East"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Bonecreeper Stylus",
+       "q": 3,
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ]
+    }
+   }
+  },
+  "survival-melee-hunter": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Black Dragonscale Helm",
+       "q": 4,
+       "icon": "inv_helmet_09",
+       "enchant": "Arcanum of Rapidity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Agility",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Bone Golem Shoulders",
+       "q": 3,
+       "icon": "inv_shoulder_03",
+       "src": "Rattlegore - Scholomance"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "q": 3,
+       "icon": "inv_misc_cape_20",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Dawn Armor",
+       "q": 4,
+       "icon": "inv_chest_leather_08",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Bracers of the Eclipse",
+       "q": 3,
+       "icon": "inv_bracer_07",
+       "enchant": "Enchant Bracer - Superior Agility",
+       "src": "Prince Tortheldrin - Dire Maul: West"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Agility",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Ranger's Belt",
+       "q": 4,
+       "icon": "inv_belt_25",
+       "src": "Pix Xizzix (STV) - 100 Tarnished Undermine Real"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Rapidity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Beastmaster's Treads",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Julio's Band",
+       "q": 4,
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Blackhand's Breadth",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Sword of Zeal",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "World drop"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Distracting Dagger",
+       "q": 3,
+       "enchant": "Enchant Weapon - Agility",
+       "src": "Prince Tortheldrin - Dire Maul: West"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Riphook",
+       "q": 3,
+       "enchant": "SAF-T Ultra Precision Scope",
+       "src": "Shadow Hunter Vosh'gajin - Blackrock Spire: Lower"
+      }
+     ]
+    }
+   }
+  },
+  "feral-dps-druid": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Eye of Rend",
+       "q": 3,
+       "icon": "inv_helmet_46",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Warchief Rend Blackhand - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Agility",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Shadowcraft Spaulders",
+       "q": 3,
+       "icon": "inv_shoulder_07",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "q": 3,
+       "icon": "inv_misc_cape_20",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Shadowcraft Tunic",
+       "q": 3,
+       "icon": "inv_chest_leather_07",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Warpwood Bracers",
+       "q": 3,
+       "icon": "inv_bracer_16",
+       "enchant": "Enchant Bracer - Superior Agility",
+       "src": "Lethtendris's Web - Quest"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Timbermaw Brawlers",
+       "q": 3,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Agility",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Might of the Timbermaw",
+       "q": 3,
+       "icon": "inv_belt_09",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Warbear Woolies",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Shadowcraft Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Rattlegore - Scholomance"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Engraved Band",
+       "q": 3,
+       "src": "Blackmaw Reclamation - Quest"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Blackhand's Breadth",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Behemoth Bones",
+       "q": 3,
+       "src": "Blackmaw Behemoth - Blackmaw Hold"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Bonecrusher",
+       "q": 3,
+       "enchant": "Enchant 2H Weapon - Superior Impact",
+       "src": "The Treasure of the Shen'dralar - Quest"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Howling Idol",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 50 Tarnished Undermine Real"
+      }
+     ]
+    }
+   }
+  },
+  "survival-hunter": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Backwood Helm",
+       "q": 3,
+       "icon": "inv_helmet_19",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "The Treasure of the Shen'dralar - Quest"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Agility",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Premier Chain Shoulders",
+       "q": 3,
+       "icon": "inv_shoulder_01",
+       "src": "PvP - Honor Vendor"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "q": 3,
+       "icon": "inv_misc_cape_20",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Ogre Forged Hauberk",
+       "q": 3,
+       "icon": "inv_chest_chain_12",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Gordok Mastiff - Dire Maul"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Bracers of the Eclipse",
+       "q": 3,
+       "icon": "inv_bracer_07",
+       "enchant": "Enchant Bracer - Superior Agility",
+       "src": "Prince Tortheldrin - Dire Maul: West"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Premier Chain Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_17",
+       "enchant": "Enchant Gloves - Greater Agility",
+       "src": "PvP - Honor Vendor"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Marksman's Girdle",
+       "q": 3,
+       "icon": "inv_belt_18",
+       "src": "Urok Doomhowl - Blackrock Spire: Lower"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Plaguehound Leggings",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Trash drop - Stratholme"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Windreaver Greaves",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Kirtonos the Herald - Scholomance"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Tarnished Elven Ring",
+       "q": 3,
+       "src": "Mizzle the Crafty - Dire Maul"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Blackhand's Breadth",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "The Blackrock Slicer",
+       "q": 3,
+       "enchant": "Enchant 2H Weapon - Agility",
+       "src": "Spirestone Battle Lord - Blackrock Spire: Lower"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Bloodseeker",
+       "q": 3,
+       "enchant": "SAF-T Ultra Precision Scope",
+       "src": "The Legend of Korrak / Korrak the Bloodrager / Hero of the Stormpike / Hero of the Frostwolf - Quest"
+      }
+     ]
+    }
+   }
+  },
+  "fire-mage": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Sorcerer's Crown",
+       "q": 4,
+       "icon": "inv_crown_02",
+       "enchant": "Arcanum of Focus",
+       "src": "Saving the Best for Last - Quest"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Sorcerer's Mantle",
+       "q": 3,
+       "icon": "inv_shoulder_23",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robe of the Archmage",
+       "q": 4,
+       "icon": "inv_chest_cloth_38",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Sorcerer's Bindings",
+       "q": 3,
+       "icon": "inv_jewelry_ring_23",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "An Earnest Proposition - Quest"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Sorcerer's Gauntlets",
+       "q": 4,
+       "icon": "inv_gauntlets_17",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Just Compensation - Quest"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Belt of the Archmage",
+       "q": 4,
+       "icon": "inv_belt_31",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Sorcerer's Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Focus",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Sorcerer's Sandals",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Rune Band of Wizardry",
+       "q": 3,
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Weakness Analyzer",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Eye of the Beast",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Sageblade",
+       "q": 4,
+       "enchant": "Enchant Weapon - Revelation",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Tome of Fiery Arcana",
+       "q": 4,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Bonecreeper Stylus",
+       "q": 3,
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ]
+    }
+   }
+  },
+  "protection-warrior": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Faceguard of Heroism",
+       "q": 4,
+       "icon": "inv_helmet_02",
+       "enchant": "Lesser Arcanum of Constitution",
+       "src": "Saving the Best for Last - Quest"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Horn of Ve'han",
+       "q": 3,
+       "icon": "inv_misc_horn_03",
+       "enchant": "Enchant Necklace - Agility",
+       "src": "Work Well Done - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Pauldrons of Heroism",
+       "q": 3,
+       "icon": "inv_shoulder_30",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "back": [
+      {
+       "name": "Stalwart Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_16",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Breastplate of Heroism",
+       "q": 4,
+       "icon": "inv_chest_plate03",
+       "enchant": "Enchant Chest - Major Stamina",
+       "src": "Saving the Best for Last - Quest"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Wristguards of Heroism",
+       "q": 3,
+       "icon": "inv_bracer_18",
+       "enchant": "Enchant Bracer - Superior Stamina",
+       "src": "An Earnest Proposition - Quest"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Handguards of Heroism",
+       "q": 4,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Strength",
+       "src": "Just Compensation - Quest"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Valiant's Waistguard",
+       "q": 4,
+       "icon": "inv_belt_33",
+       "src": "Pix Xizzix (STV) - 100 Tarnished Undermine Real"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Handcrafted Mastersmith Leggings",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Constitution",
+       "src": "Goraluk Anvilcrack - Blackrock Spire: Upper"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Sabatons of Heroism",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Julio's Band",
+       "q": 4,
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Adaptive Combat Assistant",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Royal Seal of Eldre'Thalas",
+       "q": 3,
+       "src": "Codex of Defense - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Persuader",
+       "q": 4,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "The Immovable Object",
+       "q": 4,
+       "enchant": "Enchant Shield - Greater Stamina",
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Satyr's Bow",
+       "q": 3,
+       "src": "Zevrim Thornhoof - Dire Maul: East"
+      }
+     ]
+    }
+   }
+  },
+  "affliction-warlock": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Spellweaver's Turban",
+       "q": 3,
+       "icon": "inv_helmet_62",
+       "enchant": "Arcanum of Focus",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Dark Advisor's Pendant",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_06",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Vectus - Scholomance"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Mantle of the Timbermaw",
+       "q": 3,
+       "icon": "inv_shoulder_19",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robe of Winter Night",
+       "q": 3,
+       "icon": "inv_chest_cloth_49",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Sublime Wristguards",
+       "q": 3,
+       "icon": "inv_bracer_13",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "Trash drop - Dire Maul"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Felcloth Gloves",
+       "q": 3,
+       "icon": "inv_gauntlets_19",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Frostwolf Cloth Belt",
+       "q": 3,
+       "icon": "inv_belt_04",
+       "src": "Frostwolf Clan - Honored - Reputation"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Leggings of Torment",
+       "q": 3,
+       "enchant": "Arcanum of Focus",
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Omnicast Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Golem Lord Argelmach - Blackrock Depths"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Songstone of Ironforge",
+       "q": 3,
+       "src": "The Princess's Surprise - Quest (Alliance)"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Don Mauricio's Band of Domination",
+       "q": 3,
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Weakness Analyzer",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Royal Seal of Eldre'Thalas",
+       "q": 3,
+       "src": "Harnessing Shadows - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Blade of the New Moon",
+       "q": 3,
+       "enchant": "Enchant Weapon - Revelation",
+       "src": "Immol'thar - Dire Maul: West"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Obsidian Bauble",
+       "q": 3,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Pusillin - Dire Maul: East"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Skul's Ghastly Touch",
+       "q": 3,
+       "src": "Skul - Stratholme"
+      }
+     ]
+    }
+   }
+  },
+  "demonology-warlock": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Spellweaver's Turban",
+       "q": 3,
+       "icon": "inv_helmet_62",
+       "enchant": "Arcanum of Focus",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Mantle of the Timbermaw",
+       "q": 3,
+       "icon": "inv_shoulder_19",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robe of the Void",
+       "q": 4,
+       "icon": "inv_chest_cloth_51",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Sublime Wristguards",
+       "q": 3,
+       "icon": "inv_bracer_13",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "Trash drop - Dire Maul"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Deathmist Wraps",
+       "q": 4,
+       "icon": "inv_gauntlets_32",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Just Compensation - Quest"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Belt of the Archmage",
+       "q": 4,
+       "icon": "inv_belt_31",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Skyshroud Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Focus",
+       "src": "Highlord Omokk - Blackrock Spire: Lower"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Omnicast Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Golem Lord Argelmach - Blackrock Depths"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Rune Band of Wizardry",
+       "q": 3,
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Weakness Analyzer",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Eye of the Beast",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Sageblade",
+       "q": 4,
+       "enchant": "Enchant Weapon - Revelation",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Tome of Fiery Arcana",
+       "q": 4,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Bonecreeper Stylus",
+       "q": 3,
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ]
+    }
+   }
+  },
+  "holy-priest": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Devout Crown",
+       "q": 3,
+       "icon": "inv_crown_01",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Animated Chain Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_01",
+       "enchant": "Enchant Necklace - Healing Power",
+       "src": "Ramstein the Gorger - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Devout Mantle",
+       "q": 3,
+       "icon": "inv_shoulder_02",
+       "src": "Solakar Flamewreath - Blackrock Spire: Upper"
+      }
+     ],
+     "back": [
+      {
+       "name": "Drape of Recovery",
+       "q": 3,
+       "icon": "inv_misc_cape_06",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robes of the Exalted",
+       "q": 3,
+       "icon": "inv_chest_cloth_08",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Devout Bracers",
+       "q": 3,
+       "icon": "inv_belt_31",
+       "enchant": "Enchant Bracer - Healing Power",
+       "src": "Trash drop - Stratholme"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devout Gloves",
+       "q": 3,
+       "icon": "inv_gauntlets_14",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Archivist Galford - Stratholme"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Wisdom of the Timbermaw",
+       "q": 3,
+       "icon": "inv_belt_09",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devout Skirt",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Devout Sandals",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Maleki the Pallid - Stratholme"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Band of Mending",
+       "q": 3,
+       "src": "Grand Crusader Dathrohan - Stratholme"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Blessed Band of Light",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Mindtap Talisman",
+       "q": 3,
+       "src": "Magister Kalendris - Dire Maul: West"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Serenity Field",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Gift of the Elven Magi",
+       "q": 3,
+       "enchant": "Enchant Weapon - Insight",
+       "src": "Balnazzar - Stratholme"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Penelope's Rose",
+       "q": 3,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Kirtonos the Herald - Quest"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Wand of Eternal Light",
+       "q": 3,
+       "src": "Trash drop - Blackrock Depths"
+      }
+     ]
+    }
+   }
+  },
+  "restoration-druid": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Living Crown",
+       "q": 4,
+       "icon": "inv_helmet_32",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Dragon's Eye",
+       "q": 3,
+       "icon": "inv_jewelry_amulet_04",
+       "enchant": "Enchant Necklace - Healing Power",
+       "src": "Shade of Eranikus - The Temple of Atal'Hakkar"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Feralheart Mantle",
+       "q": 3,
+       "icon": "inv_shoulder_01",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "back": [
+      {
+       "name": "Amplifying Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_18",
+       "src": "Magister Kalendris - Dire Maul: West"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Embrace of the Wind Serpent",
+       "q": 4,
+       "icon": "inv_chest_cloth_42",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Shade of Hakkar - The Temple of Atal'Hakkar"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Feralheart Bindings",
+       "q": 3,
+       "icon": "inv_bracer_09",
+       "enchant": "Enchant Bracer - Superior Spirit",
+       "src": "An Earnest Proposition - Quest"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Feralheart Gauntlets",
+       "q": 4,
+       "icon": "inv_gauntlets_17",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Just Compensation - Quest"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Caretaker's Cord",
+       "q": 4,
+       "icon": "inv_belt_05",
+       "src": "Pix Xizzix (STV) - 100 Tarnished Undermine Real"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devout Skirt",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Feralheart Sandals",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Ring of Nature's Cycles",
+       "q": 3,
+       "src": "Work Well Done - Quest"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "High Clerist's Seal",
+       "q": 3,
+       "src": "Scarlet High Clerist - Western Plaguelands (Rare Spawn)"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Mindtap Talisman",
+       "q": 3,
+       "src": "Magister Kalendris - Dire Maul: West"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Serenity Field",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Gift of the Elven Magi",
+       "q": 3,
+       "enchant": "Enchant Weapon - Mighty Spirit",
+       "src": "Balnazzar - Stratholme"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Penelope's Rose",
+       "q": 3,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Kirtonos the Herald - Quest"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Idol of Rejuvenation",
+       "q": 3,
+       "src": "Mor Grayhoof - Blackrock Spire: Lower"
+      }
+     ]
+    }
+   }
+  },
+  "shadow-priest": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Spellweaver's Turban",
+       "q": 3,
+       "icon": "inv_helmet_62",
+       "enchant": "Arcanum of Focus",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Virtuous Epaulets",
+       "q": 3,
+       "icon": "inv_shoulder_02",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Robe of Winter Night",
+       "q": 3,
+       "icon": "inv_chest_cloth_49",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Netherpearl Cuffs",
+       "q": 3,
+       "icon": "inv_bracer_13",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Gloves of Spell Mastery",
+       "q": 4,
+       "icon": "inv_gauntlets_06",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Belt of the Archmage",
+       "q": 4,
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Leggings of Torment",
+       "q": 3,
+       "enchant": "Arcanum of Focus",
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Virtuous Slippers",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Rune Band of Wizardry",
+       "q": 3,
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Weakness Analyzer",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Eye of the Beast",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Blade of the New Moon",
+       "q": 3,
+       "enchant": "Enchant Weapon - Revelation",
+       "src": "Immol'thar - Dire Maul: West"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Tome of Shadow Force",
+       "q": 4,
+       "enchant": "Enchant Off-Hand - Wisdom",
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Skul's Ghastly Touch",
+       "q": 3,
+       "src": "Skul - Stratholme"
+      }
+     ]
+    }
+   }
+  },
+  "beast-mastery-hunter": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Backwood Helm",
+       "q": 3,
+       "icon": "inv_helmet_19",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "The Treasure of the Shen'dralar - Quest"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Agility",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Shadowcraft Spaulders",
+       "q": 3,
+       "icon": "inv_shoulder_07",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "q": 3,
+       "icon": "inv_misc_cape_20",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Shadowcraft Tunic",
+       "q": 3,
+       "icon": "inv_chest_leather_07",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "General Drakkisath - Blackrock Spire: Upper"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Bracers of the Eclipse",
+       "q": 3,
+       "icon": "inv_bracer_07",
+       "enchant": "Enchant Bracer - Superior Agility",
+       "src": "Prince Tortheldrin - Dire Maul: West"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Agility",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Marksman's Girdle",
+       "q": 3,
+       "icon": "inv_belt_18",
+       "src": "Urok Doomhowl - Blackrock Spire: Lower"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Shadowcraft Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Rattlegore - Scholomance"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Tarnished Elven Ring",
+       "q": 3,
+       "src": "Mizzle the Crafty - Dire Maul"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Blackhand's Breadth",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Beastslayer's Trident",
+       "q": 3,
+       "enchant": "Enchant 2H Weapon - Agility",
+       "src": "Mapping the Way Forward / The Dark Crystal - Quest"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Riphook",
+       "q": 3,
+       "enchant": "SAF-T Ultra Precision Scope",
+       "src": "Shadow Hunter Vosh'gajin - Blackrock Spire: Lower"
+      }
+     ]
+    }
+   }
+  },
+  "combat-rogue": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Darkmantle Cap",
+       "q": 4,
+       "icon": "inv_helmet_41",
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Saving the Best for Last - Quest"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Agility",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Darkmantle Spaulders",
+       "q": 3,
+       "icon": "inv_shoulder_07",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "q": 3,
+       "icon": "inv_misc_cape_20",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Baron Rivendare - Stratholme"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Dawn Armor",
+       "q": 4,
+       "icon": "inv_chest_leather_08",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Darkmantle Bracers",
+       "q": 3,
+       "icon": "inv_bracer_07",
+       "enchant": "Enchant Bracer - Superior Agility",
+       "src": "An Earnest Proposition - Quest"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Agility",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Assassin's Waistguard",
+       "q": 4,
+       "icon": "inv_belt_26",
+       "src": "Pix Xizzix (STV) - 100 Tarnished Undermine Real"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Voracity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Darkmantle Footpads",
+       "q": 4,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Anthion's Parting Words - Quest"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Julio's Band",
+       "q": 4,
+       "src": "Stormpike Guard / Frostwolf Clan - Exalted - Reputation"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Hand of Justice",
+       "q": 3,
+       "src": "Emperor Dagran Thaurissan - Blackrock Depths"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Persuader",
+       "q": 4,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Blacksmithing - Crafted"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Felstriker",
+       "q": 4,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Warchief Rend Blackhand - Blackrock Spire: Upper"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Bloodseeker",
+       "q": 3,
+       "src": "The Legend of Korrak / Korrak the Bloodrager / Hero of the Stormpike / Hero of the Frostwolf - Quest"
+      }
+     ]
+    }
+   }
+  },
+  "protection-paladin": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Premier Chevalier Headguard",
+       "q": 3,
+       "icon": "inv_helmet_05",
+       "enchant": "Lesser Arcanum of Constitution",
+       "src": "PvP - Honor Vendor"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Horn of Ve'han",
+       "q": 3,
+       "icon": "inv_misc_horn_03",
+       "enchant": "Enchant Necklace - Spell Power",
+       "src": "Work Well Done - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Premier Chevalier Shoulders",
+       "q": 3,
+       "icon": "inv_shoulder_28",
+       "src": "PvP - Honor Vendor"
+      }
+     ],
+     "back": [
+      {
+       "name": "Stalwart Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_16",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Deathbone Chestplate",
+       "q": 3,
+       "icon": "inv_chest_chain_15",
+       "enchant": "Enchant Chest - Major Stamina",
+       "src": "Trash drop - Scholomance"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Vigorsteel Vambraces",
+       "q": 3,
+       "icon": "inv_bracer_18",
+       "enchant": "Enchant Bracer - Greater Spellpower",
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Deathbone Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_28",
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Trash drop - Scholomance"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Deathbone Girdle",
+       "q": 3,
+       "icon": "inv_belt_12",
+       "src": "Trash drop - Scholomance"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Deathbone Legguards",
+       "q": 3,
+       "enchant": "Lesser Arcanum of Constitution",
+       "src": "Trash drop - Scholomance"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Deathbone Sabatons",
+       "q": 3,
+       "enchant": "Mystic Rugged Armor Kit",
+       "src": "Trash drop - Scholomance"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Rune Band of Wizardry",
+       "q": 3,
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Adaptive Combat Assistant",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 125 Tarnished Undermine Real"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Blade of Necromancy",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Kormok - Scholomance"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Draconian Aegis of the Legion",
+       "q": 3,
+       "enchant": "Enchant Shield - Greater Stamina",
+       "src": "Lord Valthalak - Blackrock Spire: Upper"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Libram of Law",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 50 Tarnished Undermine Real"
+      }
+     ]
+    }
+   }
+  },
+  "enhancement-shaman": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Eye of Rend",
+       "q": 3,
+       "icon": "inv_helmet_46",
+       "enchant": "Arcanum of Rapidity",
+       "src": "Warchief Rend Blackhand - Blackrock Spire: Upper"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Nacreous Shell Necklace",
+       "q": 3,
+       "icon": "inv_jewelry_necklace_10",
+       "enchant": "Enchant Necklace - Strength",
+       "src": "Cannon Master Willey - Stratholme"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Mantle of the Timbermaw",
+       "q": 3,
+       "icon": "inv_shoulder_19",
+       "src": "Tailoring - Crafted"
+      }
+     ],
+     "back": [
+      {
+       "name": "Arcanoweave Cloak",
+       "q": 3,
+       "icon": "inv_misc_cape_05",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Tombstone Breastplate",
+       "q": 3,
+       "icon": "inv_chest_chain_17",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Wildheart Bracers",
+       "q": 3,
+       "icon": "inv_bracer_09",
+       "enchant": "Enchant Bracer - Superior Strength",
+       "src": "Trash drop - Stratholme"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "q": 3,
+       "enchant": "Enchant Gloves - Minor Haste",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Girdle of Insight",
+       "q": 3,
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Rapidity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Bloodmail Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Trash drop - Scholomance"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Mauricio's Band of Domination",
+       "q": 3,
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Channeler's Ring",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Blackhand's Breadth",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "The Blackrock Slicer",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Spirestone Battle Lord - Blackrock Spire: Lower"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Totem of the Maelstrom",
+       "q": 3,
+       "src": "Pix Xizzix - Stranglethorn Vale"
+      }
+     ]
+    }
+   }
+  },
+  "fury-warrior": {
+   "preraid": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Fury Visor",
+       "q": 3,
+       "icon": "inv_helmet_01",
+       "enchant": "Arcanum of Rapidity",
+       "src": "Voodoo Feathers - Quest"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "q": 3,
+       "icon": "inv_jewelry_talisman_07",
+       "enchant": "Enchant Necklace - Strength",
+       "src": "In Dreams - Quest"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Truestrike Shoulders",
+       "q": 3,
+       "icon": "inv_shoulder_10",
+       "src": "Pyroguard Emberseer - Blackrock Spire: Upper"
+      }
+     ],
+     "back": [
+      {
+       "name": "Howler's Furs",
+       "q": 3,
+       "icon": "inv_misc_cape_10",
+       "enchant": "Enchant Cloak - Agility",
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Tombstone Breastplate",
+       "q": 3,
+       "icon": "inv_chest_chain_17",
+       "enchant": "Enchant Chest - Greater Stats",
+       "src": "Darkmaster Gandling - Scholomance"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Battleborn Armbraces",
+       "q": 3,
+       "icon": "inv_bracer_17",
+       "enchant": "Enchant Bracer - Superior Strength",
+       "src": "Warchief Rend Blackhand - Blackrock Spire: Upper"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "q": 3,
+       "icon": "inv_gauntlets_26",
+       "enchant": "Enchant Gloves - Greater Strength",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Might of the Timbermaw",
+       "q": 3,
+       "icon": "inv_belt_09",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "q": 3,
+       "enchant": "Arcanum of Rapidity",
+       "src": "Leatherworking - Crafted"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Furbolg Berserker's Boots",
+       "q": 3,
+       "enchant": "Enchant Boots - Speed",
+       "src": "Trash drop - Blackmaw Hold"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Cutthroat's Signet",
+       "q": 3,
+       "src": "Pix Xizzix (STV) - 75 Tarnished Undermine Real"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Engraved Band",
+       "q": 3,
+       "src": "Blackmaw Reclamation - Quest"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "q": 3,
+       "src": "Overlord Wyrmthalak - Blackrock Spire: Lower"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Blackhand's Breadth",
+       "q": 3,
+       "src": "For The Horde! / General Drakkisath's Demise - Quest"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Stormstrike Hammer",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Stormpike Guard - Revered - Reputation"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Talon of Tor'Rel",
+       "q": 3,
+       "enchant": "Enchant Weapon - Crusader",
+       "src": "Tor'Rel - Shaper's Terrace"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Bloodseeker",
+       "q": 3,
+       "src": "The Legend of Korrak / Korrak the Bloodrager / Hero of the Stormpike / Hero of the Frostwolf - Quest"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

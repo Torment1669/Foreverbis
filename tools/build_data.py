@@ -145,7 +145,12 @@ def lua_item(it):
     if it.get("enchant"):
         parts.append(f"e={lua_str(it['enchant'])}")
     if it.get("src"):
-        parts.append(f"s={lua_str(it['src'])}")
+        src = it["src"] if len(it["src"]) <= 90 else it["src"][:87].rstrip() + "..."
+        parts.append(f"s={lua_str(src)}")
+    if it.get("icon") and re.fullmatch(r"[A-Za-z0-9_\-]+", it["icon"]):
+        parts.append(f"i={lua_str(it['icon'])}")
+    if isinstance(it.get("q"), int):
+        parts.append(f"q={it['q']}")
     if it.get("cat"):
         parts.append(f"c={lua_str(it['cat'])}")
     return "{" + ",".join(parts) + "}"

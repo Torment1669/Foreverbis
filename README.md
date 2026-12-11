@@ -42,14 +42,14 @@ Addons can't go online, so the lists are bundled in `ForeverBIS/Data/Generated.l
 - The **Update BiS data** GitHub Action runs this daily. When anything changed, it commits the new data and publishes a patch release, so WowUp picks it up.
 - A source that fails or changes its layout keeps its previous data. Pages that couldn't be read are attached to the workflow run as `scrape-debug` for fixing the scraper.
 
-Status of each source in v0.1.0:
+Status of each source:
 
 | Source | Status |
 |---|---|
-| wowtbc.gg | Pre-raid Realistic lists for all 30 specs are included. The scraper adds Full BiS and later phases. |
-| Icy Veins | Scraper ready. Their Forever pages were still being filled in at launch. |
-| Mobalytics | Scraper ready (experimental). |
-| Wowhead | Scraper ready (experimental). |
+| wowtbc.gg | Working. Realistic and Full, every phase in the site's dropdown. |
+| Wowhead | Working. Ranked alternatives per slot with item IDs. One list per phase, shown under both Realistic and Full. |
+| Icy Veins | Experimental. Their Forever gear pages were still empty at launch. |
+| Mobalytics | Experimental. |
 
 Items are matched by name. Item IDs (for icons, links and the model) come from the scraped pages, and the addon also learns them in game from anything you equip, carry or hover over.
 

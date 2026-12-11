@@ -1,0 +1,2317 @@
+{
+ "source": "Wowhead",
+ "updated": "2026-12-11",
+ "phase_names": {
+  "p1": "Phase 1"
+ },
+ "gear": {
+  "feral-tank-druid": {
+   "p1": {
+    "realistic": {
+     "mainhand": [
+      {
+       "name": "Manual Crowd Pummeler",
+       "id": 9449,
+       "q": 3,
+       "src": "Crowd Pummeler 9-60"
+      },
+      {
+       "name": "Unyielding Maul",
+       "id": 18531,
+       "q": 3,
+       "src": "Gordok Tribute"
+      },
+      {
+       "name": "Tuskblade Halberd",
+       "id": 280059,
+       "q": 3,
+       "src": "Bonesnout the Unbroken"
+      },
+      {
+       "name": "Flame Wrath",
+       "id": 11809,
+       "q": 3,
+       "src": "Ambassador Flamelash"
+      },
+      {
+       "name": "The Unstoppable Force",
+       "id": 19323,
+       "q": 4,
+       "src": "Frostwolf Clan Stormpike Guard"
+      }
+     ],
+     "head": [
+      {
+       "name": "Feralheart Faceguard",
+       "id": 226801,
+       "q": 4,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Warbear Helm",
+       "id": 252485,
+       "q": 4,
+       "src": "Warbear Helm"
+      },
+      {
+       "name": "Mask of the Unforgiven",
+       "id": 13404,
+       "q": 3,
+       "src": "The Unforgiven"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Feralheart Pauldrons",
+       "id": 226798,
+       "q": 3,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Atal'ai Spaulders",
+       "id": 10783,
+       "q": 3,
+       "src": "The Temple of Atal'Hakkar Balcony Bosses"
+      },
+      {
+       "name": "Truestrike Shoulders",
+       "id": 12927,
+       "q": 3,
+       "src": "Pyroguard Emberseer"
+      }
+     ],
+     "back": [
+      {
+       "name": "Stalwart Cloak",
+       "id": 272415,
+       "q": 3,
+       "src": "75 Tarnished Undermine Real"
+      },
+      {
+       "name": "Howler's Furs",
+       "id": 272414,
+       "q": 3,
+       "src": "75 Tarnished Undermine Real"
+      },
+      {
+       "name": "Cloak of Warding",
+       "id": 18413,
+       "q": 3,
+       "src": "Cloak of Warding"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Feralheart Armor",
+       "id": 226804,
+       "q": 4,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Timbermaw Tunic",
+       "id": 252484,
+       "q": 4,
+       "src": "Timbermaw Tunic"
+      },
+      {
+       "name": "Songbird Blouse",
+       "id": 13378,
+       "q": 3,
+       "src": "Hearthsinger Forresten"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Feralheart Wristguards",
+       "id": 226796,
+       "q": 3,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Blackmist Armguards",
+       "id": 12966,
+       "q": 3,
+       "src": "The Beast"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Slaghide Gauntlets",
+       "id": 13258,
+       "q": 3,
+       "src": "Urok Doomhowl"
+      },
+      {
+       "name": "Warden's Leather Gauntlets",
+       "id": 252549,
+       "q": 3,
+       "src": "Warden's Leather Gauntlets (Leatherworking BOP)"
+      },
+      {
+       "name": "Feralheart Grips",
+       "id": 226802,
+       "q": 4,
+       "src": "T0.5 Questline"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Dinosaur Hide Belt",
+       "id": 287040,
+       "q": 3,
+       "src": "The Shaper's Terrace (Zone Drop BOE)"
+      },
+      {
+       "name": "Warden's Leather Waistguard",
+       "id": 252475,
+       "q": 3,
+       "src": "Warden's Leather Waistguard (Leatherworking BOP)"
+      },
+      {
+       "name": "Cloudrunner Girdle",
+       "id": 13252,
+       "q": 3,
+       "src": "Quartermaster Zigris"
+      },
+      {
+       "name": "Feralheart Waistguard",
+       "id": 226797,
+       "q": 3,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Feralheart Girdle",
+       "id": 226789,
+       "q": 3,
+       "src": "T0.5 Questline"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Feralheart Legguards",
+       "id": 226799,
+       "q": 3,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Outrider's Lizardhide Pants",
+       "id": 22741,
+       "q": 4,
+       "src": "Warsong Outriders (Exalted) Silverwing Sentinels (Exalted)"
+      },
+      {
+       "name": "Warbear Woolies",
+       "id": 15065,
+       "q": 3,
+       "src": "Warbear Woolies (Leatherworking BOE)"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Feralheart Treads",
+       "id": 226803,
+       "q": 4,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Warden's Leather Boots",
+       "id": 252470,
+       "q": 3,
+       "src": "Warden's Leather Boots (Leatherworking BOP)"
+      },
+      {
+       "name": "Boots of Ferocity",
+       "id": 22472,
+       "q": 3,
+       "src": "Isalien"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Ring of Protection",
+       "id": 15855,
+       "q": 3,
+       "src": "Hidden Treasures"
+      },
+      {
+       "name": "Ouroboros Ring",
+       "id": 260216,
+       "q": 3,
+       "src": "Blackmaw Reclamation"
+      },
+      {
+       "name": "Thrall's Resolve",
+       "id": 12544,
+       "q": 3,
+       "src": "The Princess Saved?"
+      },
+      {
+       "name": "Band of Flesh",
+       "id": 13373,
+       "q": 3,
+       "src": "Ramstein the Gorger"
+      },
+      {
+       "name": "Naglering",
+       "id": 11669,
+       "q": 3,
+       "src": "Golem Lord Argelmach"
+      },
+      {
+       "name": "Don Julio's Band",
+       "id": 19325,
+       "q": 4,
+       "src": "Frostwolf Clan (Exalted) Stormpike Guard (Exalted)"
+      },
+      {
+       "name": "Cutthroat's Signet",
+       "id": 272408,
+       "q": 3,
+       "src": "75 Tarnished Undermine Real"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Ouroboros Ring",
+       "id": 260216,
+       "q": 3,
+       "src": "Blackmaw Reclamation"
+      },
+      {
+       "name": "Thrall's Resolve",
+       "id": 12544,
+       "q": 3,
+       "src": "The Princess Saved?"
+      },
+      {
+       "name": "Band of Flesh",
+       "id": 13373,
+       "q": 3,
+       "src": "Ramstein the Gorger"
+      },
+      {
+       "name": "Naglering",
+       "id": 11669,
+       "q": 3,
+       "src": "Golem Lord Argelmach"
+      },
+      {
+       "name": "Don Julio's Band",
+       "id": 19325,
+       "q": 4,
+       "src": "Frostwolf Clan (Exalted) Stormpike Guard (Exalted)"
+      },
+      {
+       "name": "Cutthroat's Signet",
+       "id": 272408,
+       "q": 3,
+       "src": "75 Tarnished Undermine Real"
+      },
+      {
+       "name": "Ring of Protection",
+       "id": 15855,
+       "q": 3,
+       "src": "Hidden Treasures"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Horn of Ve'han",
+       "id": 275736,
+       "q": 3,
+       "src": "Work Well Done"
+      },
+      {
+       "name": "Amulet of the Darkmoon",
+       "id": 19491,
+       "q": 4,
+       "src": "1200 Tickets - Amulet of the Darkmoon"
+      },
+      {
+       "name": "Beads of Ogre Might",
+       "id": 22150,
+       "q": 3,
+       "src": "Falrin's Vendetta T0.5 Questline"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Idol of Brutality",
+       "id": 23198,
+       "q": 3,
+       "src": "Magistrate Barthilas"
+      },
+      {
+       "name": "Enraged Idol",
+       "id": 272428,
+       "q": 3,
+       "src": "50 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Adaptive Combat Assistant",
+       "id": 272437,
+       "q": 3,
+       "src": "125 Tarnished Undermine Real"
+      },
+      {
+       "name": "Defiler's Talisman",
+       "id": 20072,
+       "q": 3,
+       "src": "The Defilers The League of Arathor"
+      },
+      {
+       "name": "Glimmering Mithril Insignia",
+       "id": 10418,
+       "q": 2,
+       "src": "Did You Lose This? (Blacksmithing)"
+      },
+      {
+       "name": "Mark of Tyranny",
+       "id": 13966,
+       "q": 3,
+       "src": "For The Horde! General Drakkisath's Demise"
+      },
+      {
+       "name": "Vigilance Charm",
+       "id": 18370,
+       "q": 3,
+       "src": "Immol'thar"
+      },
+      {
+       "name": "The Lion Horn of Stormwind",
+       "id": 14557,
+       "q": 4,
+       "src": "BoE World Drop"
+      },
+      {
+       "name": "Heart of Wyrmthalak",
+       "id": 22321,
+       "q": 3,
+       "src": "Overlord Wyrmthalak"
+      },
+      {
+       "name": "Cleansed Vilebranch Medallion",
+       "id": 270275,
+       "q": 2,
+       "src": "Saving Sharpbeak Job Opening: Guard Captain of Revantusk Village"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Defiler's Talisman",
+       "id": 20072,
+       "q": 3,
+       "src": "The Defilers The League of Arathor"
+      },
+      {
+       "name": "Glimmering Mithril Insignia",
+       "id": 10418,
+       "q": 2,
+       "src": "Did You Lose This? (Blacksmithing)"
+      },
+      {
+       "name": "Mark of Tyranny",
+       "id": 13966,
+       "q": 3,
+       "src": "For The Horde! General Drakkisath's Demise"
+      },
+      {
+       "name": "Vigilance Charm",
+       "id": 18370,
+       "q": 3,
+       "src": "Immol'thar"
+      },
+      {
+       "name": "The Lion Horn of Stormwind",
+       "id": 14557,
+       "q": 4,
+       "src": "BoE World Drop"
+      },
+      {
+       "name": "Heart of Wyrmthalak",
+       "id": 22321,
+       "q": 3,
+       "src": "Overlord Wyrmthalak"
+      },
+      {
+       "name": "Cleansed Vilebranch Medallion",
+       "id": 270275,
+       "q": 2,
+       "src": "Saving Sharpbeak Job Opening: Guard Captain of Revantusk Village"
+      },
+      {
+       "name": "Adaptive Combat Assistant",
+       "id": 272437,
+       "q": 3,
+       "src": "125 Tarnished Undermine Real"
+      }
+     ]
+    },
+    "full": {
+     "mainhand": [
+      {
+       "name": "Manual Crowd Pummeler",
+       "id": 9449,
+       "q": 3,
+       "src": "Crowd Pummeler 9-60"
+      },
+      {
+       "name": "Unyielding Maul",
+       "id": 18531,
+       "q": 3,
+       "src": "Gordok Tribute"
+      },
+      {
+       "name": "Tuskblade Halberd",
+       "id": 280059,
+       "q": 3,
+       "src": "Bonesnout the Unbroken"
+      },
+      {
+       "name": "Flame Wrath",
+       "id": 11809,
+       "q": 3,
+       "src": "Ambassador Flamelash"
+      },
+      {
+       "name": "The Unstoppable Force",
+       "id": 19323,
+       "q": 4,
+       "src": "Frostwolf Clan Stormpike Guard"
+      }
+     ],
+     "head": [
+      {
+       "name": "Feralheart Faceguard",
+       "id": 226801,
+       "q": 4,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Warbear Helm",
+       "id": 252485,
+       "q": 4,
+       "src": "Warbear Helm"
+      },
+      {
+       "name": "Mask of the Unforgiven",
+       "id": 13404,
+       "q": 3,
+       "src": "The Unforgiven"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Feralheart Pauldrons",
+       "id": 226798,
+       "q": 3,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Atal'ai Spaulders",
+       "id": 10783,
+       "q": 3,
+       "src": "The Temple of Atal'Hakkar Balcony Bosses"
+      },
+      {
+       "name": "Truestrike Shoulders",
+       "id": 12927,
+       "q": 3,
+       "src": "Pyroguard Emberseer"
+      }
+     ],
+     "back": [
+      {
+       "name": "Stalwart Cloak",
+       "id": 272415,
+       "q": 3,
+       "src": "75 Tarnished Undermine Real"
+      },
+      {
+       "name": "Howler's Furs",
+       "id": 272414,
+       "q": 3,
+       "src": "75 Tarnished Undermine Real"
+      },
+      {
+       "name": "Cloak of Warding",
+       "id": 18413,
+       "q": 3,
+       "src": "Cloak of Warding"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Feralheart Armor",
+       "id": 226804,
+       "q": 4,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Timbermaw Tunic",
+       "id": 252484,
+       "q": 4,
+       "src": "Timbermaw Tunic"
+      },
+      {
+       "name": "Songbird Blouse",
+       "id": 13378,
+       "q": 3,
+       "src": "Hearthsinger Forresten"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Feralheart Wristguards",
+       "id": 226796,
+       "q": 3,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Blackmist Armguards",
+       "id": 12966,
+       "q": 3,
+       "src": "The Beast"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Slaghide Gauntlets",
+       "id": 13258,
+       "q": 3,
+       "src": "Urok Doomhowl"
+      },
+      {
+       "name": "Warden's Leather Gauntlets",
+       "id": 252549,
+       "q": 3,
+       "src": "Warden's Leather Gauntlets (Leatherworking BOP)"
+      },
+      {
+       "name": "Feralheart Grips",
+       "id": 226802,
+       "q": 4,
+       "src": "T0.5 Questline"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Dinosaur Hide Belt",
+       "id": 287040,
+       "q": 3,
+       "src": "The Shaper's Terrace (Zone Drop BOE)"
+      },
+      {
+       "name": "Warden's Leather Waistguard",
+       "id": 252475,
+       "q": 3,
+       "src": "Warden's Leather Waistguard (Leatherworking BOP)"
+      },
+      {
+       "name": "Cloudrunner Girdle",
+       "id": 13252,
+       "q": 3,
+       "src": "Quartermaster Zigris"
+      },
+      {
+       "name": "Feralheart Waistguard",
+       "id": 226797,
+       "q": 3,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Feralheart Girdle",
+       "id": 226789,
+       "q": 3,
+       "src": "T0.5 Questline"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Feralheart Legguards",
+       "id": 226799,
+       "q": 3,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Outrider's Lizardhide Pants",
+       "id": 22741,
+       "q": 4,
+       "src": "Warsong Outriders (Exalted) Silverwing Sentinels (Exalted)"
+      },
+      {
+       "name": "Warbear Woolies",
+       "id": 15065,
+       "q": 3,
+       "src": "Warbear Woolies (Leatherworking BOE)"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Feralheart Treads",
+       "id": 226803,
+       "q": 4,
+       "src": "T0.5 Questline"
+      },
+      {
+       "name": "Warden's Leather Boots",
+       "id": 252470,
+       "q": 3,
+       "src": "Warden's Leather Boots (Leatherworking BOP)"
+      },
+      {
+       "name": "Boots of Ferocity",
+       "id": 22472,
+       "q": 3,
+       "src": "Isalien"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Ring of Protection",
+       "id": 15855,
+       "q": 3,
+       "src": "Hidden Treasures"
+      },
+      {
+       "name": "Ouroboros Ring",
+       "id": 260216,
+       "q": 3,
+       "src": "Blackmaw Reclamation"
+      },
+      {
+       "name": "Thrall's Resolve",
+       "id": 12544,
+       "q": 3,
+       "src": "The Princess Saved?"
+      },
+      {
+       "name": "Band of Flesh",
+       "id": 13373,
+       "q": 3,
+       "src": "Ramstein the Gorger"
+      },
+      {
+       "name": "Naglering",
+       "id": 11669,
+       "q": 3,
+       "src": "Golem Lord Argelmach"
+      },
+      {
+       "name": "Don Julio's Band",
+       "id": 19325,
+       "q": 4,
+       "src": "Frostwolf Clan (Exalted) Stormpike Guard (Exalted)"
+      },
+      {
+       "name": "Cutthroat's Signet",
+       "id": 272408,
+       "q": 3,
+       "src": "75 Tarnished Undermine Real"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Ouroboros Ring",
+       "id": 260216,
+       "q": 3,
+       "src": "Blackmaw Reclamation"
+      },
+      {
+       "name": "Thrall's Resolve",
+       "id": 12544,
+       "q": 3,
+       "src": "The Princess Saved?"
+      },
+      {
+       "name": "Band of Flesh",
+       "id": 13373,
+       "q": 3,
+       "src": "Ramstein the Gorger"
+      },
+      {
+       "name": "Naglering",
+       "id": 11669,
+       "q": 3,
+       "src": "Golem Lord Argelmach"
+      },
+      {
+       "name": "Don Julio's Band",
+       "id": 19325,
+       "q": 4,
+       "src": "Frostwolf Clan (Exalted) Stormpike Guard (Exalted)"
+      },
+      {
+       "name": "Cutthroat's Signet",
+       "id": 272408,
+       "q": 3,
+       "src": "75 Tarnished Undermine Real"
+      },
+      {
+       "name": "Ring of Protection",
+       "id": 15855,
+       "q": 3,
+       "src": "Hidden Treasures"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Horn of Ve'han",
+       "id": 275736,
+       "q": 3,
+       "src": "Work Well Done"
+      },
+      {
+       "name": "Amulet of the Darkmoon",
+       "id": 19491,
+       "q": 4,
+       "src": "1200 Tickets - Amulet of the Darkmoon"
+      },
+      {
+       "name": "Beads of Ogre Might",
+       "id": 22150,
+       "q": 3,
+       "src": "Falrin's Vendetta T0.5 Questline"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Idol of Brutality",
+       "id": 23198,
+       "q": 3,
+       "src": "Magistrate Barthilas"
+      },
+      {
+       "name": "Enraged Idol",
+       "id": 272428,
+       "q": 3,
+       "src": "50 Tarnished Undermine Real"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Adaptive Combat Assistant",
+       "id": 272437,
+       "q": 3,
+       "src": "125 Tarnished Undermine Real"
+      },
+      {
+       "name": "Defiler's Talisman",
+       "id": 20072,
+       "q": 3,
+       "src": "The Defilers The League of Arathor"
+      },
+      {
+       "name": "Glimmering Mithril Insignia",
+       "id": 10418,
+       "q": 2,
+       "src": "Did You Lose This? (Blacksmithing)"
+      },
+      {
+       "name": "Mark of Tyranny",
+       "id": 13966,
+       "q": 3,
+       "src": "For The Horde! General Drakkisath's Demise"
+      },
+      {
+       "name": "Vigilance Charm",
+       "id": 18370,
+       "q": 3,
+       "src": "Immol'thar"
+      },
+      {
+       "name": "The Lion Horn of Stormwind",
+       "id": 14557,
+       "q": 4,
+       "src": "BoE World Drop"
+      },
+      {
+       "name": "Heart of Wyrmthalak",
+       "id": 22321,
+       "q": 3,
+       "src": "Overlord Wyrmthalak"
+      },
+      {
+       "name": "Cleansed Vilebranch Medallion",
+       "id": 270275,
+       "q": 2,
+       "src": "Saving Sharpbeak Job Opening: Guard Captain of Revantusk Village"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Defiler's Talisman",
+       "id": 20072,
+       "q": 3,
+       "src": "The Defilers The League of Arathor"
+      },
+      {
+       "name": "Glimmering Mithril Insignia",
+       "id": 10418,
+       "q": 2,
+       "src": "Did You Lose This? (Blacksmithing)"
+      },
+      {
+       "name": "Mark of Tyranny",
+       "id": 13966,
+       "q": 3,
+       "src": "For The Horde! General Drakkisath's Demise"
+      },
+      {
+       "name": "Vigilance Charm",
+       "id": 18370,
+       "q": 3,
+       "src": "Immol'thar"
+      },
+      {
+       "name": "The Lion Horn of Stormwind",
+       "id": 14557,
+       "q": 4,
+       "src": "BoE World Drop"
+      },
+      {
+       "name": "Heart of Wyrmthalak",
+       "id": 22321,
+       "q": 3,
+       "src": "Overlord Wyrmthalak"
+      },
+      {
+       "name": "Cleansed Vilebranch Medallion",
+       "id": 270275,
+       "q": 2,
+       "src": "Saving Sharpbeak Job Opening: Guard Captain of Revantusk Village"
+      },
+      {
+       "name": "Adaptive Combat Assistant",
+       "id": 272437,
+       "q": 3,
+       "src": "125 Tarnished Undermine Real"
+      }
+     ]
+    }
+   }
+  },
+  "survival-melee-hunter": {
+   "p1": {
+    "realistic": {
+     "head": [
+      {
+       "name": "Black Dragonscale Helm",
+       "id": 252605,
+       "q": 4,
+       "src": "Black Dragonscale Helm ( Leatherworking ): Rugged Leather x20, Black Dragonscale x40, Enchanted Leather x12, Cured Rugged Hide x4, Pristine Scale x10, Rune Thread x2, Fel Leather x20"
+      },
+      {
+       "name": "Backwood Helm",
+       "id": 18421,
+       "q": 3,
+       "src": "Quest ( Dire Maul )"
+      },
+      {
+       "name": "Beastmaster's Cap",
+       "id": 22013,
+       "q": 4,
+       "src": "Quest"
+      },
+      {
+       "name": "Crown of Tyranny",
+       "id": 13359,
+       "q": 3,
+       "src": "Zone Drop ( Stratholme )"
+      },
+      {
+       "name": "Ragefury Eyepatch",
+       "id": 11735,
+       "q": 3,
+       "src": "Hurley Blackbreath ( Blackrock Depths )"
+      },
+      {
+       "name": "Eye of Rend",
+       "id": 12587,
+       "q": 3,
+       "src": "Warchief Rend Blackhand ( Blackrock Spire )"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Darkspear Epaulets",
+       "id": 272106,
+       "q": 4,
+       "src": "Creeg Bothunk ( The Barrens ), Darkspear Raiders (Exalted): 18 96 16"
+      },
+      {
+       "name": "Theramore Epaulets",
+       "id": 271956,
+       "q": 4,
+       "src": "Bryanna Embreeze ( The Barrens ), Theramore Expeditionary Force : Requires Exalted, 17 26 1"
+      },
+      {
+       "name": "Death's Clutch",
+       "id": 14503,
+       "q": 3,
+       "src": "Ras Frostwhisper ( Scholomance )"
+      },
+      {
+       "name": "Stratholme Militia Shoulderguard",
+       "id": 18742,
+       "q": 3,
+       "src": "Zone Drop ( Stratholme )"
+      },
+      {
+       "name": "Truestrike Shoulders",
+       "id": 12927,
+       "q": 3,
+       "src": "Pyroguard Emberseer ( Blackrock Spire )"
+      },
+      {
+       "name": "Hermit's Pauldron",
+       "id": 275737,
+       "q": 3,
+       "src": "Work Well Done ( Mount Hyjal )"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "id": 13340,
+       "q": 3,
+       "src": "Baron Rivendare ( Stratholme )"
+      },
+      {
+       "name": "Howler's Furs",
+       "id": 272414,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Heliotrope Cloak",
+       "id": 18496,
+       "q": 3,
+       "src": "Zone Drop ( Dire Maul )"
+      },
+      {
+       "name": "Shifting Cloak",
+       "id": 18511,
+       "q": 4,
+       "src": "Shifting Cloak ( Leatherworking ): Rugged Leather x30, Essence of Air x12, Skin of Shadow x4, Guardian Stone x8, Cured Rugged Hide x4, Rune Thread x8"
+      },
+      {
+       "name": "Blackveil Cape",
+       "id": 11626,
+       "q": 3,
+       "src": "High Interrogator Gerstahn ( Blackrock Depths )"
+      },
+      {
+       "name": "Premier Sergeant's Cloak",
+       "id": 272578,
+       "q": 3,
+       "src": "PvP"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Dawn Armor",
+       "id": 252483,
+       "q": 4,
+       "src": "Dawn Armor ( Leatherworking ): Enchanted Leather x6, Guardian Stone x10, Essence of Water x20, Pristine Scale x10, Cured Rugged Hide x4, Rune Thread x10, Fel Leather x20"
+      },
+      {
+       "name": "Beastmaster's Tunic",
+       "id": 22060,
+       "q": 4,
+       "src": "Quest"
+      },
+      {
+       "name": "Furbolg Rib Protector",
+       "id": 280084,
+       "q": 3,
+       "src": "Sabella No-Eyes"
+      },
+      {
+       "name": "Timbermaw Tunic",
+       "id": 252484,
+       "q": 4,
+       "src": "Timbermaw Tunic ( Leatherworking ): Enchanted Leather x6, Powerful Mojo x20, Living Essence x20, Pristine Scale x10, Cured Rugged Hide x4, Rune Thread x10, Fel Leather x20"
+      },
+      {
+       "name": "Ogre Forged Hauberk",
+       "id": 18530,
+       "q": 3,
+       "src": "Zone Drop ( Dire Maul )"
+      },
+      {
+       "name": "Savage Gladiator Chain",
+       "id": 11726,
+       "q": 4,
+       "src": "Gorosh the Dervish ( Blackrock Depths )"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Bracers of the Eclipse",
+       "id": 18375,
+       "q": 3,
+       "src": "Prince Tortheldrin ( Dire Maul )"
+      },
+      {
+       "name": "Beastmaster's Bindings",
+       "id": 226885,
+       "q": 3,
+       "src": "Quest Vendor: 25"
+      },
+      {
+       "name": "Slashclaw Bracers",
+       "id": 13211,
+       "q": 3,
+       "src": "Halycon ( Blackrock Spire )"
+      },
+      {
+       "name": "Deepfury Bracers",
+       "id": 13120,
+       "q": 3,
+       "src": "Drop"
+      },
+      {
+       "name": "Arena Wristguards",
+       "id": 18709,
+       "q": 3,
+       "src": "Arena Spoils"
+      },
+      {
+       "name": "Triumphant Bracers",
+       "id": 15679,
+       "q": 2,
+       "src": "Drop"
+      },
+      {
+       "name": "Supreme Bracers",
+       "id": 15436,
+       "q": 2,
+       "src": "Drop"
+      },
+      {
+       "name": "Masterwork Bracers",
+       "id": 10265,
+       "q": 2,
+       "src": "Drop"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "id": 15063,
+       "q": 3,
+       "src": "Devilsaur Gauntlets ( Leatherworking ): Rugged Leather x30, Devilsaur Leather x8, Rune Thread"
+      },
+      {
+       "name": "Voone's Vice Grips",
+       "id": 13963,
+       "q": 3,
+       "src": "Quest ( Blackrock Spire )"
+      },
+      {
+       "name": "Stormshroud Gloves",
+       "id": 21278,
+       "q": 3,
+       "src": "Stormshroud Gloves ( Leatherworking ): Enchanted Leather x6, Essence of Water x4, Essence of Air x4, Cured Rugged Hide x2, Ironweb Spider Silk x2"
+      },
+      {
+       "name": "Gauntlets of Accuracy",
+       "id": 18349,
+       "q": 3,
+       "src": "Illyanna Ravenoak ( Dire Maul )"
+      },
+      {
+       "name": "Storm Gauntlets",
+       "id": 12632,
+       "q": 3,
+       "src": "Storm Gauntlets ( Leatherworking ): Rugged Leather x20, Enchanted Leather x4, Essence of Water x4, Blue Sapphire x4, Rune Thread"
+      },
+      {
+       "name": "Raider Gloves",
+       "id": 272099,
+       "q": 4,
+       "src": "Creeg Bothunk ( The Barrens ), Darkspear Raiders : Requires Exalted, 10 83 93"
+      },
+      {
+       "name": "Theramore Gloves",
+       "id": 271948,
+       "q": 4,
+       "src": "Bryanna Embreeze ( The Barrens ), Theramore Expeditionary Force : Requires Exalted, 11 16 34"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Ranger's Belt",
+       "id": 272397,
+       "q": 4,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 100"
+      },
+      {
+       "name": "Warpwood Binding",
+       "id": 18393,
+       "q": 3,
+       "src": "Tendris Warpwood ( Dire Maul )"
+      },
+      {
+       "name": "Defiler's Chain Girdle",
+       "id": 20150,
+       "q": 3,
+       "src": "Rutherford Twing ( Arathi Highlands ), The Defilers : Requires Honored, 7 96 84"
+      },
+      {
+       "name": "Highlander's Chain Girdle",
+       "id": 20043,
+       "q": 3,
+       "src": "Samuel Hawke ( Arathi Highlands ), The League of Arathor : Requires Honored, 8 80 66"
+      },
+      {
+       "name": "Marksman's Girdle",
+       "id": 22232,
+       "q": 3,
+       "src": "Urok Doomhowl ( Blackrock Spire )"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "id": 15062,
+       "q": 3,
+       "src": "Devilsaur Leggings ( Leatherworking ): Rugged Leather x30, Devilsaur Leather x14, Cured Rugged Hide , Rune Thread"
+      },
+      {
+       "name": "Plaguehound Leggings",
+       "id": 18736,
+       "q": 3,
+       "src": "Unknown"
+      },
+      {
+       "name": "Blademaster Leggings",
+       "id": 12963,
+       "q": 3,
+       "src": "The Beast ( Blackrock Spire )"
+      },
+      {
+       "name": "Defias Enforcer's Legguards",
+       "id": 276746,
+       "q": 3,
+       "src": "Blazeroar ( Alcaz Prison )"
+      },
+      {
+       "name": "Leggings of Destruction",
+       "id": 18524,
+       "q": 3,
+       "src": "King Gordok ( Dire Maul )"
+      },
+      {
+       "name": "Legguards of the Chromatic Defier",
+       "id": 12903,
+       "q": 4,
+       "src": "Legplates of the Chromatic Defier ( Western Plaguelands )"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Beastmaster's Boots",
+       "id": 22061,
+       "q": 4,
+       "src": "Quest"
+      },
+      {
+       "name": "Windreaver Greaves",
+       "id": 13967,
+       "q": 3,
+       "src": "Kirtonos the Herald ( Scholomance )"
+      },
+      {
+       "name": "Bloodmail Boots",
+       "id": 14616,
+       "q": 3,
+       "src": "Zone Drop ( Scholomance )"
+      },
+      {
+       "name": "Apprentice's Protective Treads",
+       "id": 280078,
+       "q": 3,
+       "src": "Gortek the Apprentice ( Blackmaw Hold )"
+      },
+      {
+       "name": "Scalegut Treaders",
+       "id": 275618,
+       "q": 3,
+       "src": "Scalegut Treaders ( Leatherworking ): Heavy Scorpid Scale x6, Enchanted Leather x3, Essence of Fire x3, Rune Thread x6"
+      },
+      {
+       "name": "Shadowcraft Boots",
+       "id": 16711,
+       "q": 3,
+       "src": "Rattlegore ( Scholomance ) Black Market"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "id": 15411,
+       "q": 3,
+       "src": "In Dreams ( Western Plaguelands )"
+      },
+      {
+       "name": "Amulet of the Darkmoon",
+       "id": 19491,
+       "q": 4,
+       "src": "1200 Tickets - Amulet of the Darkmoon Gelvas Grimegate : 1200"
+      },
+      {
+       "name": "Beads of Ogre Might",
+       "id": 22150,
+       "q": 3,
+       "src": "Falrin's Vendetta ( Dire Maul )"
+      },
+      {
+       "name": "Pendant of Celerity",
+       "id": 22340,
+       "q": 3,
+       "src": "Lord Valthalak ( Blackrock Spire )"
+      },
+      {
+       "name": "Nacreous Shell Necklace",
+       "id": 22403,
+       "q": 3,
+       "src": "Cannon Master Willey ( Stratholme )"
+      },
+      {
+       "name": "Star of Mystaria",
+       "id": 12103,
+       "q": 3,
+       "src": "Drop"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Julio's Band",
+       "id": 19325,
+       "q": 4,
+       "src": "Stormpike Guard (Alliance): Requires Exalted, 75 55 55 Frostwolf Clan (Horde): Requires Exalted, 75 55 55"
+      },
+      {
+       "name": "Painweaver Band",
+       "id": 13098,
+       "q": 3,
+       "src": "General Drakkisath ( Blackrock Spire )"
+      },
+      {
+       "name": "Amalgam's Band",
+       "id": 22326,
+       "q": 3,
+       "src": "Kormok ( Scholomance )"
+      },
+      {
+       "name": "Cutthroat's Signet",
+       "id": 272408,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Channeler's Ring",
+       "id": 272406,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Blackstone Ring",
+       "id": 17713,
+       "q": 3,
+       "src": "Princess Theradras ( Maraudon )"
+      },
+      {
+       "name": "Tarnished Elven Ring",
+       "id": 18500,
+       "q": 3,
+       "src": "Zone Drop ( Dire Maul )"
+      },
+      {
+       "name": "Ring of Demonic Guile",
+       "id": 18314,
+       "q": 3,
+       "src": "Alzzin the Wildshaper ( Dire Maul )"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Painweaver Band",
+       "id": 13098,
+       "q": 3,
+       "src": "General Drakkisath ( Blackrock Spire )"
+      },
+      {
+       "name": "Amalgam's Band",
+       "id": 22326,
+       "q": 3,
+       "src": "Kormok ( Scholomance )"
+      },
+      {
+       "name": "Cutthroat's Signet",
+       "id": 272408,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Channeler's Ring",
+       "id": 272406,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Blackstone Ring",
+       "id": 17713,
+       "q": 3,
+       "src": "Princess Theradras ( Maraudon )"
+      },
+      {
+       "name": "Tarnished Elven Ring",
+       "id": 18500,
+       "q": 3,
+       "src": "Zone Drop ( Dire Maul )"
+      },
+      {
+       "name": "Ring of Demonic Guile",
+       "id": 18314,
+       "q": 3,
+       "src": "Alzzin the Wildshaper ( Dire Maul )"
+      },
+      {
+       "name": "Don Julio's Band",
+       "id": 19325,
+       "q": 4,
+       "src": "Stormpike Guard (Alliance): Requires Exalted, 75 55 55 Frostwolf Clan (Horde): Requires Exalted, 75 55 55"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "id": 22321,
+       "q": 3,
+       "src": "Overlord Wyrmthalak ( Blackrock Spire )"
+      },
+      {
+       "name": "Blackhand's Breadth",
+       "id": 13965,
+       "q": 3,
+       "src": "Quest ( Blackrock Spire )"
+      },
+      {
+       "name": "Adaptive Combat Assistant",
+       "id": 272437,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 125"
+      },
+      {
+       "name": "Rune of the Guard Captain",
+       "id": 19120,
+       "q": 2,
+       "src": "Job Opening: Guard Captain of Revantusk Village ( The Hinterlands ) Primal Torntusk ( The Hinterlands ): 5 86 19"
+      },
+      {
+       "name": "Hand of Justice",
+       "id": 11815,
+       "q": 3,
+       "src": "Emperor Dagran Thaurissan ( Blackrock Depths )"
+      },
+      {
+       "name": "Behemoth Bones",
+       "id": 280065,
+       "q": 3,
+       "src": "Blackmaw Behemoth"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Blackhand's Breadth",
+       "id": 13965,
+       "q": 3,
+       "src": "Quest ( Blackrock Spire )"
+      },
+      {
+       "name": "Adaptive Combat Assistant",
+       "id": 272437,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 125"
+      },
+      {
+       "name": "Rune of the Guard Captain",
+       "id": 19120,
+       "q": 2,
+       "src": "Job Opening: Guard Captain of Revantusk Village ( The Hinterlands ) Primal Torntusk ( The Hinterlands ): 5 86 19"
+      },
+      {
+       "name": "Hand of Justice",
+       "id": 11815,
+       "q": 3,
+       "src": "Emperor Dagran Thaurissan ( Blackrock Depths )"
+      },
+      {
+       "name": "Behemoth Bones",
+       "id": 280065,
+       "q": 3,
+       "src": "Blackmaw Behemoth"
+      },
+      {
+       "name": "Heart of Wyrmthalak",
+       "id": 22321,
+       "q": 3,
+       "src": "Overlord Wyrmthalak ( Blackrock Spire )"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Teebu's Blazing Longsword",
+       "id": 1728,
+       "q": 4,
+       "src": "Unknown"
+      },
+      {
+       "name": "Sword of Zeal",
+       "id": 6622,
+       "q": 3,
+       "src": "Drop"
+      },
+      {
+       "name": "Dal'Rend's Sacred Charge",
+       "id": 12940,
+       "q": 3,
+       "src": "Warchief Rend Blackhand ( Blackrock Spire )"
+      },
+      {
+       "name": "Krol Blade",
+       "id": 2244,
+       "q": 4,
+       "src": "Drop"
+      },
+      {
+       "name": "Axe of the Deep Woods",
+       "id": 811,
+       "q": 4,
+       "src": "Drop"
+      },
+      {
+       "name": "Bagh Nakh",
+       "id": 250618,
+       "q": 3,
+       "src": "Bagh Nakh ( Blacksmithing ): Legionite Bar x10, Heavy Thorium Bar x10, Azerothium Bar x10, Star Ruby x4, Blue Sapphire x4"
+      },
+      {
+       "name": "Dragon's Call",
+       "id": 10847,
+       "q": 4,
+       "src": "Shade of Eranikus ( The Temple of Atal'Hakkar )"
+      },
+      {
+       "name": "Frostbite",
+       "id": 19103,
+       "q": 3,
+       "src": "Frostwolf Clan : Requires Revered, 30 31 53"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Distracting Dagger",
+       "id": 18392,
+       "q": 3,
+       "src": "Prince Tortheldrin ( Dire Maul )"
+      },
+      {
+       "name": "Alcor's Sunrazor",
+       "id": 14555,
+       "q": 4,
+       "src": "Blackhand Assassin ( Blackrock Spire )"
+      },
+      {
+       "name": "Bonescraper",
+       "id": 13368,
+       "q": 3,
+       "src": "Baron Rivendare ( Stratholme )"
+      },
+      {
+       "name": "Frightalon",
+       "id": 14024,
+       "q": 3,
+       "src": "Kirtonos the Herald ( Scholomance )"
+      },
+      {
+       "name": "Lefty's Brass Knuckle",
+       "id": 22317,
+       "q": 3,
+       "src": "Arena Spoils ( Blackrock Depths )"
+      },
+      {
+       "name": "Julie's Dagger",
+       "id": 6660,
+       "q": 3,
+       "src": "Drop"
+      },
+      {
+       "name": "Felstriker",
+       "id": 12590,
+       "q": 4,
+       "src": "Warchief Rend Blackhand ( Blackrock Spire )"
+      },
+      {
+       "name": "King Mosh's Tooth",
+       "id": 286613,
+       "q": 3,
+       "src": "King Mosh ( Un'Goro Crater )"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Satyr's Bow",
+       "id": 18323,
+       "q": 3,
+       "src": "Zevrim Thornhoof ( Dire Maul )"
+      },
+      {
+       "name": "Blackcrow",
+       "id": 12651,
+       "q": 3,
+       "src": "Shadow Hunter Vosh'gajin ( Blackrock Spire )"
+      },
+      {
+       "name": "Deep Jungle Rifle",
+       "id": 280020,
+       "q": 3,
+       "src": "Thunderhoof ( The Shaper's Terrace )"
+      },
+      {
+       "name": "Ancient Bone Bow",
+       "id": 18680,
+       "q": 3,
+       "src": "Zone Drop ( Scholomance )"
+      },
+      {
+       "name": "Truesight Rifle",
+       "id": 280083,
+       "q": 3,
+       "src": "Sabella No-Eyes"
+      },
+      {
+       "name": "Escape Plan",
+       "id": 287026,
+       "q": 3,
+       "src": "Zone Drop ( Alcaz Prison )"
+      }
+     ]
+    },
+    "full": {
+     "head": [
+      {
+       "name": "Black Dragonscale Helm",
+       "id": 252605,
+       "q": 4,
+       "src": "Black Dragonscale Helm ( Leatherworking ): Rugged Leather x20, Black Dragonscale x40, Enchanted Leather x12, Cured Rugged Hide x4, Pristine Scale x10, Rune Thread x2, Fel Leather x20"
+      },
+      {
+       "name": "Backwood Helm",
+       "id": 18421,
+       "q": 3,
+       "src": "Quest ( Dire Maul )"
+      },
+      {
+       "name": "Beastmaster's Cap",
+       "id": 22013,
+       "q": 4,
+       "src": "Quest"
+      },
+      {
+       "name": "Crown of Tyranny",
+       "id": 13359,
+       "q": 3,
+       "src": "Zone Drop ( Stratholme )"
+      },
+      {
+       "name": "Ragefury Eyepatch",
+       "id": 11735,
+       "q": 3,
+       "src": "Hurley Blackbreath ( Blackrock Depths )"
+      },
+      {
+       "name": "Eye of Rend",
+       "id": 12587,
+       "q": 3,
+       "src": "Warchief Rend Blackhand ( Blackrock Spire )"
+      }
+     ],
+     "shoulder": [
+      {
+       "name": "Darkspear Epaulets",
+       "id": 272106,
+       "q": 4,
+       "src": "Creeg Bothunk ( The Barrens ), Darkspear Raiders (Exalted): 18 96 16"
+      },
+      {
+       "name": "Theramore Epaulets",
+       "id": 271956,
+       "q": 4,
+       "src": "Bryanna Embreeze ( The Barrens ), Theramore Expeditionary Force : Requires Exalted, 17 26 1"
+      },
+      {
+       "name": "Death's Clutch",
+       "id": 14503,
+       "q": 3,
+       "src": "Ras Frostwhisper ( Scholomance )"
+      },
+      {
+       "name": "Stratholme Militia Shoulderguard",
+       "id": 18742,
+       "q": 3,
+       "src": "Zone Drop ( Stratholme )"
+      },
+      {
+       "name": "Truestrike Shoulders",
+       "id": 12927,
+       "q": 3,
+       "src": "Pyroguard Emberseer ( Blackrock Spire )"
+      },
+      {
+       "name": "Hermit's Pauldron",
+       "id": 275737,
+       "q": 3,
+       "src": "Work Well Done ( Mount Hyjal )"
+      }
+     ],
+     "back": [
+      {
+       "name": "Cape of the Black Baron",
+       "id": 13340,
+       "q": 3,
+       "src": "Baron Rivendare ( Stratholme )"
+      },
+      {
+       "name": "Howler's Furs",
+       "id": 272414,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Heliotrope Cloak",
+       "id": 18496,
+       "q": 3,
+       "src": "Zone Drop ( Dire Maul )"
+      },
+      {
+       "name": "Shifting Cloak",
+       "id": 18511,
+       "q": 4,
+       "src": "Shifting Cloak ( Leatherworking ): Rugged Leather x30, Essence of Air x12, Skin of Shadow x4, Guardian Stone x8, Cured Rugged Hide x4, Rune Thread x8"
+      },
+      {
+       "name": "Blackveil Cape",
+       "id": 11626,
+       "q": 3,
+       "src": "High Interrogator Gerstahn ( Blackrock Depths )"
+      },
+      {
+       "name": "Premier Sergeant's Cloak",
+       "id": 272578,
+       "q": 3,
+       "src": "PvP"
+      }
+     ],
+     "chest": [
+      {
+       "name": "Dawn Armor",
+       "id": 252483,
+       "q": 4,
+       "src": "Dawn Armor ( Leatherworking ): Enchanted Leather x6, Guardian Stone x10, Essence of Water x20, Pristine Scale x10, Cured Rugged Hide x4, Rune Thread x10, Fel Leather x20"
+      },
+      {
+       "name": "Beastmaster's Tunic",
+       "id": 22060,
+       "q": 4,
+       "src": "Quest"
+      },
+      {
+       "name": "Furbolg Rib Protector",
+       "id": 280084,
+       "q": 3,
+       "src": "Sabella No-Eyes"
+      },
+      {
+       "name": "Timbermaw Tunic",
+       "id": 252484,
+       "q": 4,
+       "src": "Timbermaw Tunic ( Leatherworking ): Enchanted Leather x6, Powerful Mojo x20, Living Essence x20, Pristine Scale x10, Cured Rugged Hide x4, Rune Thread x10, Fel Leather x20"
+      },
+      {
+       "name": "Ogre Forged Hauberk",
+       "id": 18530,
+       "q": 3,
+       "src": "Zone Drop ( Dire Maul )"
+      },
+      {
+       "name": "Savage Gladiator Chain",
+       "id": 11726,
+       "q": 4,
+       "src": "Gorosh the Dervish ( Blackrock Depths )"
+      }
+     ],
+     "wrist": [
+      {
+       "name": "Bracers of the Eclipse",
+       "id": 18375,
+       "q": 3,
+       "src": "Prince Tortheldrin ( Dire Maul )"
+      },
+      {
+       "name": "Beastmaster's Bindings",
+       "id": 226885,
+       "q": 3,
+       "src": "Quest Vendor: 25"
+      },
+      {
+       "name": "Slashclaw Bracers",
+       "id": 13211,
+       "q": 3,
+       "src": "Halycon ( Blackrock Spire )"
+      },
+      {
+       "name": "Deepfury Bracers",
+       "id": 13120,
+       "q": 3,
+       "src": "Drop"
+      },
+      {
+       "name": "Arena Wristguards",
+       "id": 18709,
+       "q": 3,
+       "src": "Arena Spoils"
+      },
+      {
+       "name": "Triumphant Bracers",
+       "id": 15679,
+       "q": 2,
+       "src": "Drop"
+      },
+      {
+       "name": "Supreme Bracers",
+       "id": 15436,
+       "q": 2,
+       "src": "Drop"
+      },
+      {
+       "name": "Masterwork Bracers",
+       "id": 10265,
+       "q": 2,
+       "src": "Drop"
+      }
+     ],
+     "hands": [
+      {
+       "name": "Devilsaur Gauntlets",
+       "id": 15063,
+       "q": 3,
+       "src": "Devilsaur Gauntlets ( Leatherworking ): Rugged Leather x30, Devilsaur Leather x8, Rune Thread"
+      },
+      {
+       "name": "Voone's Vice Grips",
+       "id": 13963,
+       "q": 3,
+       "src": "Quest ( Blackrock Spire )"
+      },
+      {
+       "name": "Stormshroud Gloves",
+       "id": 21278,
+       "q": 3,
+       "src": "Stormshroud Gloves ( Leatherworking ): Enchanted Leather x6, Essence of Water x4, Essence of Air x4, Cured Rugged Hide x2, Ironweb Spider Silk x2"
+      },
+      {
+       "name": "Gauntlets of Accuracy",
+       "id": 18349,
+       "q": 3,
+       "src": "Illyanna Ravenoak ( Dire Maul )"
+      },
+      {
+       "name": "Storm Gauntlets",
+       "id": 12632,
+       "q": 3,
+       "src": "Storm Gauntlets ( Leatherworking ): Rugged Leather x20, Enchanted Leather x4, Essence of Water x4, Blue Sapphire x4, Rune Thread"
+      },
+      {
+       "name": "Raider Gloves",
+       "id": 272099,
+       "q": 4,
+       "src": "Creeg Bothunk ( The Barrens ), Darkspear Raiders : Requires Exalted, 10 83 93"
+      },
+      {
+       "name": "Theramore Gloves",
+       "id": 271948,
+       "q": 4,
+       "src": "Bryanna Embreeze ( The Barrens ), Theramore Expeditionary Force : Requires Exalted, 11 16 34"
+      }
+     ],
+     "waist": [
+      {
+       "name": "Ranger's Belt",
+       "id": 272397,
+       "q": 4,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 100"
+      },
+      {
+       "name": "Warpwood Binding",
+       "id": 18393,
+       "q": 3,
+       "src": "Tendris Warpwood ( Dire Maul )"
+      },
+      {
+       "name": "Defiler's Chain Girdle",
+       "id": 20150,
+       "q": 3,
+       "src": "Rutherford Twing ( Arathi Highlands ), The Defilers : Requires Honored, 7 96 84"
+      },
+      {
+       "name": "Highlander's Chain Girdle",
+       "id": 20043,
+       "q": 3,
+       "src": "Samuel Hawke ( Arathi Highlands ), The League of Arathor : Requires Honored, 8 80 66"
+      },
+      {
+       "name": "Marksman's Girdle",
+       "id": 22232,
+       "q": 3,
+       "src": "Urok Doomhowl ( Blackrock Spire )"
+      }
+     ],
+     "legs": [
+      {
+       "name": "Devilsaur Leggings",
+       "id": 15062,
+       "q": 3,
+       "src": "Devilsaur Leggings ( Leatherworking ): Rugged Leather x30, Devilsaur Leather x14, Cured Rugged Hide , Rune Thread"
+      },
+      {
+       "name": "Plaguehound Leggings",
+       "id": 18736,
+       "q": 3,
+       "src": "Unknown"
+      },
+      {
+       "name": "Blademaster Leggings",
+       "id": 12963,
+       "q": 3,
+       "src": "The Beast ( Blackrock Spire )"
+      },
+      {
+       "name": "Defias Enforcer's Legguards",
+       "id": 276746,
+       "q": 3,
+       "src": "Blazeroar ( Alcaz Prison )"
+      },
+      {
+       "name": "Leggings of Destruction",
+       "id": 18524,
+       "q": 3,
+       "src": "King Gordok ( Dire Maul )"
+      },
+      {
+       "name": "Legguards of the Chromatic Defier",
+       "id": 12903,
+       "q": 4,
+       "src": "Legplates of the Chromatic Defier ( Western Plaguelands )"
+      }
+     ],
+     "feet": [
+      {
+       "name": "Beastmaster's Boots",
+       "id": 22061,
+       "q": 4,
+       "src": "Quest"
+      },
+      {
+       "name": "Windreaver Greaves",
+       "id": 13967,
+       "q": 3,
+       "src": "Kirtonos the Herald ( Scholomance )"
+      },
+      {
+       "name": "Bloodmail Boots",
+       "id": 14616,
+       "q": 3,
+       "src": "Zone Drop ( Scholomance )"
+      },
+      {
+       "name": "Apprentice's Protective Treads",
+       "id": 280078,
+       "q": 3,
+       "src": "Gortek the Apprentice ( Blackmaw Hold )"
+      },
+      {
+       "name": "Scalegut Treaders",
+       "id": 275618,
+       "q": 3,
+       "src": "Scalegut Treaders ( Leatherworking ): Heavy Scorpid Scale x6, Enchanted Leather x3, Essence of Fire x3, Rune Thread x6"
+      },
+      {
+       "name": "Shadowcraft Boots",
+       "id": 16711,
+       "q": 3,
+       "src": "Rattlegore ( Scholomance ) Black Market"
+      }
+     ],
+     "neck": [
+      {
+       "name": "Mark of Fordring",
+       "id": 15411,
+       "q": 3,
+       "src": "In Dreams ( Western Plaguelands )"
+      },
+      {
+       "name": "Amulet of the Darkmoon",
+       "id": 19491,
+       "q": 4,
+       "src": "1200 Tickets - Amulet of the Darkmoon Gelvas Grimegate : 1200"
+      },
+      {
+       "name": "Beads of Ogre Might",
+       "id": 22150,
+       "q": 3,
+       "src": "Falrin's Vendetta ( Dire Maul )"
+      },
+      {
+       "name": "Pendant of Celerity",
+       "id": 22340,
+       "q": 3,
+       "src": "Lord Valthalak ( Blackrock Spire )"
+      },
+      {
+       "name": "Nacreous Shell Necklace",
+       "id": 22403,
+       "q": 3,
+       "src": "Cannon Master Willey ( Stratholme )"
+      },
+      {
+       "name": "Star of Mystaria",
+       "id": 12103,
+       "q": 3,
+       "src": "Drop"
+      }
+     ],
+     "finger1": [
+      {
+       "name": "Don Julio's Band",
+       "id": 19325,
+       "q": 4,
+       "src": "Stormpike Guard (Alliance): Requires Exalted, 75 55 55 Frostwolf Clan (Horde): Requires Exalted, 75 55 55"
+      },
+      {
+       "name": "Painweaver Band",
+       "id": 13098,
+       "q": 3,
+       "src": "General Drakkisath ( Blackrock Spire )"
+      },
+      {
+       "name": "Amalgam's Band",
+       "id": 22326,
+       "q": 3,
+       "src": "Kormok ( Scholomance )"
+      },
+      {
+       "name": "Cutthroat's Signet",
+       "id": 272408,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Channeler's Ring",
+       "id": 272406,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Blackstone Ring",
+       "id": 17713,
+       "q": 3,
+       "src": "Princess Theradras ( Maraudon )"
+      },
+      {
+       "name": "Tarnished Elven Ring",
+       "id": 18500,
+       "q": 3,
+       "src": "Zone Drop ( Dire Maul )"
+      },
+      {
+       "name": "Ring of Demonic Guile",
+       "id": 18314,
+       "q": 3,
+       "src": "Alzzin the Wildshaper ( Dire Maul )"
+      }
+     ],
+     "finger2": [
+      {
+       "name": "Painweaver Band",
+       "id": 13098,
+       "q": 3,
+       "src": "General Drakkisath ( Blackrock Spire )"
+      },
+      {
+       "name": "Amalgam's Band",
+       "id": 22326,
+       "q": 3,
+       "src": "Kormok ( Scholomance )"
+      },
+      {
+       "name": "Cutthroat's Signet",
+       "id": 272408,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Channeler's Ring",
+       "id": 272406,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 75"
+      },
+      {
+       "name": "Blackstone Ring",
+       "id": 17713,
+       "q": 3,
+       "src": "Princess Theradras ( Maraudon )"
+      },
+      {
+       "name": "Tarnished Elven Ring",
+       "id": 18500,
+       "q": 3,
+       "src": "Zone Drop ( Dire Maul )"
+      },
+      {
+       "name": "Ring of Demonic Guile",
+       "id": 18314,
+       "q": 3,
+       "src": "Alzzin the Wildshaper ( Dire Maul )"
+      },
+      {
+       "name": "Don Julio's Band",
+       "id": 19325,
+       "q": 4,
+       "src": "Stormpike Guard (Alliance): Requires Exalted, 75 55 55 Frostwolf Clan (Horde): Requires Exalted, 75 55 55"
+      }
+     ],
+     "trinket1": [
+      {
+       "name": "Heart of Wyrmthalak",
+       "id": 22321,
+       "q": 3,
+       "src": "Overlord Wyrmthalak ( Blackrock Spire )"
+      },
+      {
+       "name": "Blackhand's Breadth",
+       "id": 13965,
+       "q": 3,
+       "src": "Quest ( Blackrock Spire )"
+      },
+      {
+       "name": "Adaptive Combat Assistant",
+       "id": 272437,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 125"
+      },
+      {
+       "name": "Rune of the Guard Captain",
+       "id": 19120,
+       "q": 2,
+       "src": "Job Opening: Guard Captain of Revantusk Village ( The Hinterlands ) Primal Torntusk ( The Hinterlands ): 5 86 19"
+      },
+      {
+       "name": "Hand of Justice",
+       "id": 11815,
+       "q": 3,
+       "src": "Emperor Dagran Thaurissan ( Blackrock Depths )"
+      },
+      {
+       "name": "Behemoth Bones",
+       "id": 280065,
+       "q": 3,
+       "src": "Blackmaw Behemoth"
+      }
+     ],
+     "trinket2": [
+      {
+       "name": "Blackhand's Breadth",
+       "id": 13965,
+       "q": 3,
+       "src": "Quest ( Blackrock Spire )"
+      },
+      {
+       "name": "Adaptive Combat Assistant",
+       "id": 272437,
+       "q": 3,
+       "src": "Pix Xizzix ( Stranglethorn Vale ): 125"
+      },
+      {
+       "name": "Rune of the Guard Captain",
+       "id": 19120,
+       "q": 2,
+       "src": "Job Opening: Guard Captain of Revantusk Village ( The Hinterlands ) Primal Torntusk ( The Hinterlands ): 5 86 19"
+      },
+      {
+       "name": "Hand of Justice",
+       "id": 11815,
+       "q": 3,
+       "src": "Emperor Dagran Thaurissan ( Blackrock Depths )"
+      },
+      {
+       "name": "Behemoth Bones",
+       "id": 280065,
+       "q": 3,
+       "src": "Blackmaw Behemoth"
+      },
+      {
+       "name": "Heart of Wyrmthalak",
+       "id": 22321,
+       "q": 3,
+       "src": "Overlord Wyrmthalak ( Blackrock Spire )"
+      }
+     ],
+     "mainhand": [
+      {
+       "name": "Teebu's Blazing Longsword",
+       "id": 1728,
+       "q": 4,
+       "src": "Unknown"
+      },
+      {
+       "name": "Sword of Zeal",
+       "id": 6622,
+       "q": 3,
+       "src": "Drop"
+      },
+      {
+       "name": "Dal'Rend's Sacred Charge",
+       "id": 12940,
+       "q": 3,
+       "src": "Warchief Rend Blackhand ( Blackrock Spire )"
+      },
+      {
+       "name": "Krol Blade",
+       "id": 2244,
+       "q": 4,
+       "src": "Drop"
+      },
+      {
+       "name": "Axe of the Deep Woods",
+       "id": 811,
+       "q": 4,
+       "src": "Drop"
+      },
+      {
+       "name": "Bagh Nakh",
+       "id": 250618,
+       "q": 3,
+       "src": "Bagh Nakh ( Blacksmithing ): Legionite Bar x10, Heavy Thorium Bar x10, Azerothium Bar x10, Star Ruby x4, Blue Sapphire x4"
+      },
+      {
+       "name": "Dragon's Call",
+       "id": 10847,
+       "q": 4,
+       "src": "Shade of Eranikus ( The Temple of Atal'Hakkar )"
+      },
+      {
+       "name": "Frostbite",
+       "id": 19103,
+       "q": 3,
+       "src": "Frostwolf Clan : Requires Revered, 30 31 53"
+      }
+     ],
+     "offhand": [
+      {
+       "name": "Distracting Dagger",
+       "id": 18392,
+       "q": 3,
+       "src": "Prince Tortheldrin ( Dire Maul )"
+      },
+      {
+       "name": "Alcor's Sunrazor",
+       "id": 14555,
+       "q": 4,
+       "src": "Blackhand Assassin ( Blackrock Spire )"
+      },
+      {
+       "name": "Bonescraper",
+       "id": 13368,
+       "q": 3,
+       "src": "Baron Rivendare ( Stratholme )"
+      },
+      {
+       "name": "Frightalon",
+       "id": 14024,
+       "q": 3,
+       "src": "Kirtonos the Herald ( Scholomance )"
+      },
+      {
+       "name": "Lefty's Brass Knuckle",
+       "id": 22317,
+       "q": 3,
+       "src": "Arena Spoils ( Blackrock Depths )"
+      },
+      {
+       "name": "Julie's Dagger",
+       "id": 6660,
+       "q": 3,
+       "src": "Drop"
+      },
+      {
+       "name": "Felstriker",
+       "id": 12590,
+       "q": 4,
+       "src": "Warchief Rend Blackhand ( Blackrock Spire )"
+      },
+      {
+       "name": "King Mosh's Tooth",
+       "id": 286613,
+       "q": 3,
+       "src": "King Mosh ( Un'Goro Crater )"
+      }
+     ],
+     "ranged": [
+      {
+       "name": "Satyr's Bow",
+       "id": 18323,
+       "q": 3,
+       "src": "Zevrim Thornhoof ( Dire Maul )"
+      },
+      {
+       "name": "Blackcrow",
+       "id": 12651,
+       "q": 3,
+       "src": "Shadow Hunter Vosh'gajin ( Blackrock Spire )"
+      },
+      {
+       "name": "Deep Jungle Rifle",
+       "id": 280020,
+       "q": 3,
+       "src": "Thunderhoof ( The Shaper's Terrace )"
+      },
+      {
+       "name": "Ancient Bone Bow",
+       "id": 18680,
+       "q": 3,
+       "src": "Zone Drop ( Scholomance )"
+      },
+      {
+       "name": "Truesight Rifle",
+       "id": 280083,
+       "q": 3,
+       "src": "Sabella No-Eyes"
+      },
+      {
+       "name": "Escape Plan",
+       "id": 287026,
+       "q": 3,
+       "src": "Zone Drop ( Alcaz Prison )"
+      }
+     ]
+    }
+   }
+  }
+ }
+}

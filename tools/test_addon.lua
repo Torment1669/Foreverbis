@@ -6,7 +6,7 @@ local failures = 0
 local function check(cond, msg)
     if not cond then
         failures = failures + 1
-        print("FAIL: " .. msg)
+        io.stderr:write("FAIL: " .. msg .. "\n")
     end
 end
 
@@ -157,6 +157,19 @@ for file in toc:gmatch("\n([%w\\_]+%.lua)") do
     chunk("ForeverBIS", ns)
 end
 
+-- fixed gear fixture so the checks don't depend on the scraped data
+ns.Data.gear["wowtbc.gg"]["balance-druid"] = { preraid = { realistic = {
+    head = { { n = "Feralheart Cowl", e = "Arcanum of Focus", s = "Quest" }, { n = "Whitemend Hood", s = "Crafted" } },
+    neck = { { n = "Nacreous Shell Necklace", e = "Enchant Necklace - Spell Power" } },
+    finger1 = { { n = "Rune Band of Wizardry" } },
+    trinket1 = { { n = "Weakness Analyzer", i = "inv_misc_enggizmos_19", q = 3 } },
+    ranged = { { n = "Swarming Idol" } } } } }
+ns.Data.gear["wowtbc.gg"]["feral-tank-druid"] = { preraid = { realistic = {
+    head = { { n = "Mask of the Unforgiven" } } } } }
+ns.Data.gear["Wowhead"]["balance-druid"] = nil
+ns.Data.gear["wowtbc.gg"]["arcane-mage"] = { preraid = { realistic = { finger1 = { { n = "Channeler's Ring" } } } } }
+ns.Data.gear["wowtbc.gg"]["balance-druid"].preraid.realistic.finger2 = { { n = "Channeler's Ring" } }
+
 -- add consumables test data for one source so the tab has rows
 ns.Data.consumables["Wowhead"]["balance-druid"] = { realistic = {
     { n = "Major Mana Potion", c = "Potion" }, { n = "Greater Arcane Elixir", c = "Elixir", q = 3 } } }
@@ -188,7 +201,9 @@ check(head.enchText.text == "Arcanum of Focus", "enchant shown")
 check(head.dot.shown, "disagreement dot on head (Mobalytics differs)")
 check(not f.gear.slots.neck.dot.shown, "no disagreement on neck")
 check(f.gear.slots.ranged.nameText.text == "Swarming Idol", "ranged/relic slot still shows when the client has no RangedSlot")
-check(f.footer.text:find("2 / 17 owned"), "footer owned count: " .. tostring(f.footer.text))
+check(f.footer.text:find("2 / 6 owned"), "footer owned count: " .. tostring(f.footer.text))
+local tr = f.gear.slots.trinket1
+check(tr.icon.texture == "Interface\\Icons\\inv_misc_enggizmos_19", "icon from site data before the client knows the item")
 
 -- slot tooltip
 head.scripts.OnEnter(head)
